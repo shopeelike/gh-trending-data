@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T10:55:50+00:00",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T16:57:35+00:00",
  "periods": [
   "daily",
   "weekly"
@@ -18,17 +18,17 @@
   {
    "period": "daily",
    "language": "any",
-   "count": 13
+   "count": 11
   },
   {
    "period": "daily",
    "language": "typescript",
-   "count": 19
+   "count": 14
   },
   {
    "period": "daily",
    "language": "javascript",
-   "count": 12
+   "count": 11
   },
   {
    "period": "daily",
@@ -38,32 +38,32 @@
   {
    "period": "daily",
    "language": "go",
-   "count": 20
+   "count": 21
   },
   {
    "period": "daily",
    "language": "rust",
-   "count": 8
+   "count": 9
   },
   {
    "period": "daily",
    "language": "c#",
-   "count": 15
+   "count": 17
   },
   {
    "period": "weekly",
    "language": "any",
-   "count": 18
+   "count": 17
   },
   {
    "period": "weekly",
    "language": "typescript",
-   "count": 19
+   "count": 20
   },
   {
    "period": "weekly",
    "language": "javascript",
-   "count": 10
+   "count": 14
   },
   {
    "period": "weekly",
@@ -73,17 +73,17 @@
   {
    "period": "weekly",
    "language": "go",
-   "count": 22
+   "count": 20
   },
   {
    "period": "weekly",
    "language": "rust",
-   "count": 10
+   "count": 12
   },
   {
    "period": "weekly",
    "language": "c#",
-   "count": 16
+   "count": 19
   }
  ],
  "repos": [
@@ -91,21 +91,21 @@
    "full_name": "stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "language": "TypeScript",
-   "stars": 181589,
-   "forks": 11708,
-   "gained": 19830,
+   "stars": 185438,
+   "forks": 11927,
+   "gained": 20076,
    "appearances": [
     {
      "period": "weekly",
      "language": "any",
      "rank": 8,
-     "gained": 19830
+     "gained": 20076
     },
     {
      "period": "weekly",
      "language": "typescript",
-     "rank": 2,
-     "gained": 19830
+     "rank": 3,
+     "gained": 20076
     }
    ]
   },
@@ -113,59 +113,15 @@
    "full_name": "Ray-lea/Argus",
    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
    "language": "Rust",
-   "stars": 19095,
-   "forks": 630,
-   "gained": 1780,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "rust",
-     "rank": 4,
-     "gained": 1780
-    },
-    {
-     "period": "weekly",
-     "language": "rust",
-     "rank": 7,
-     "gained": 11030
-    }
-   ]
-  },
-  {
-   "full_name": "Niko1221/Strata",
-   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-   "language": "C++",
-   "stars": 63040,
-   "forks": 7077,
-   "gained": 9653,
+   "stars": 20956,
+   "forks": 711,
+   "gained": 11576,
    "appearances": [
     {
      "period": "weekly",
-     "language": "any",
-     "rank": 9,
-     "gained": 9653
-    }
-   ]
-  },
-  {
-   "full_name": "magnitudedev/magnitude",
-   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-   "language": "Rust",
-   "stars": 19315,
-   "forks": 1633,
-   "gained": 8800,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "any",
-     "rank": 1,
-     "gained": 8800
-    },
-    {
-     "period": "weekly",
      "language": "rust",
-     "rank": 1,
-     "gained": 8800
+     "rank": 10,
+     "gained": 11576
     }
    ]
   },
@@ -173,27 +129,49 @@
    "full_name": "twobirdsfly/Hentai-Park",
    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
    "language": "TypeScript",
-   "stars": 13811,
-   "forks": 1775,
-   "gained": 1646,
+   "stars": 17130,
+   "forks": 2013,
+   "gained": 2655,
    "appearances": [
     {
      "period": "daily",
      "language": "any",
-     "rank": 7,
-     "gained": 1646
+     "rank": 5,
+     "gained": 2655
     },
     {
      "period": "daily",
      "language": "typescript",
      "rank": 2,
-     "gained": 1646
+     "gained": 2655
     },
     {
      "period": "weekly",
      "language": "typescript",
      "rank": 17,
-     "gained": 8532
+     "gained": 10606
+    }
+   ]
+  },
+  {
+   "full_name": "magnitudedev/magnitude",
+   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "language": "Rust",
+   "stars": 20270,
+   "forks": 1673,
+   "gained": 8440,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "any",
+     "rank": 3,
+     "gained": 8440
+    },
+    {
+     "period": "weekly",
+     "language": "rust",
+     "rank": 1,
+     "gained": 8440
     }
    ]
   },
@@ -201,21 +179,59 @@
    "full_name": "hindsightai/hindsight",
    "description": "Hindsight: Agent Memory That Learns",
    "language": "Python",
-   "stars": 72848,
-   "forks": 9137,
-   "gained": 7709,
+   "stars": 73609,
+   "forks": 9131,
+   "gained": 8313,
    "appearances": [
     {
      "period": "weekly",
      "language": "any",
-     "rank": 14,
-     "gained": 7709
+     "rank": 10,
+     "gained": 8313
     },
     {
      "period": "weekly",
      "language": "python",
-     "rank": 6,
-     "gained": 7709
+     "rank": 4,
+     "gained": 8313
+    }
+   ]
+  },
+  {
+   "full_name": "Niko1221/Strata",
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "language": "C++",
+   "stars": 64069,
+   "forks": 7162,
+   "gained": 7858,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "any",
+     "rank": 16,
+     "gained": 7858
+    }
+   ]
+  },
+  {
+   "full_name": "BaaRai/ARTEX",
+   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "language": "Go",
+   "stars": 42534,
+   "forks": 15302,
+   "gained": 1296,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "go",
+     "rank": 4,
+     "gained": 1296
+    },
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 9,
+     "gained": 7763
     }
    ]
   },
@@ -223,21 +239,27 @@
    "full_name": "DietrichGebert/ponytail",
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "language": "JavaScript",
-   "stars": 212796,
-   "forks": 12863,
-   "gained": 1316,
+   "stars": 213721,
+   "forks": 12673,
+   "gained": 752,
    "appearances": [
     {
      "period": "daily",
      "language": "javascript",
-     "rank": 3,
-     "gained": 1316
+     "rank": 4,
+     "gained": 752
+    },
+    {
+     "period": "weekly",
+     "language": "any",
+     "rank": 15,
+     "gained": 6790
     },
     {
      "period": "weekly",
      "language": "javascript",
-     "rank": 3,
-     "gained": 6037
+     "rank": 2,
+     "gained": 6790
     }
    ]
   },
@@ -245,27 +267,27 @@
    "full_name": "heygen-com/hyperframes",
    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "language": "TypeScript",
-   "stars": 102486,
-   "forks": 9714,
-   "gained": 2731,
+   "stars": 106231,
+   "forks": 10056,
+   "gained": 3188,
    "appearances": [
     {
      "period": "daily",
      "language": "any",
-     "rank": 1,
-     "gained": 2731
+     "rank": 2,
+     "gained": 3188
     },
     {
      "period": "daily",
      "language": "typescript",
      "rank": 1,
-     "gained": 2731
+     "gained": 3188
     },
     {
      "period": "weekly",
      "language": "typescript",
-     "rank": 18,
-     "gained": 5747
+     "rank": 20,
+     "gained": 6098
     }
    ]
   },
@@ -273,65 +295,21 @@
    "full_name": "tt-a1i/archify",
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "language": "JavaScript",
-   "stars": 109961,
-   "forks": 7597,
-   "gained": 863,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "javascript",
-     "rank": 12,
-     "gained": 863
-    },
-    {
-     "period": "weekly",
-     "language": "any",
-     "rank": 16,
-     "gained": 5253
-    },
-    {
-     "period": "weekly",
-     "language": "javascript",
-     "rank": 2,
-     "gained": 5253
-    }
-   ]
-  },
-  {
-   "full_name": "RinDig/icm-architect",
-   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-   "language": "Python",
-   "stars": 12151,
-   "forks": 1044,
-   "gained": 5251,
+   "stars": 110780,
+   "forks": 7607,
+   "gained": 5274,
    "appearances": [
     {
      "period": "weekly",
      "language": "any",
-     "rank": 4,
-     "gained": 5251
+     "rank": 17,
+     "gained": 5274
     },
     {
      "period": "weekly",
-     "language": "python",
-     "rank": 2,
-     "gained": 5251
-    }
-   ]
-  },
-  {
-   "full_name": "affaan-m/ECC",
-   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "language": "JavaScript",
-   "stars": 322645,
-   "forks": 47214,
-   "gained": 5046,
-   "appearances": [
-    {
-     "period": "weekly",
      "language": "javascript",
-     "rank": 8,
-     "gained": 5046
+     "rank": 3,
+     "gained": 5274
     }
    ]
   },
@@ -339,65 +317,21 @@
    "full_name": "langbot-app/LangBot",
    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
    "language": "Python",
-   "stars": 24632,
-   "forks": 2562,
-   "gained": 4981,
+   "stars": 24997,
+   "forks": 2345,
+   "gained": 5089,
    "appearances": [
     {
      "period": "weekly",
      "language": "any",
-     "rank": 3,
-     "gained": 4981
-    },
-    {
-     "period": "weekly",
-     "language": "python",
-     "rank": 1,
-     "gained": 4981
-    }
-   ]
-  },
-  {
-   "full_name": "thesysdev/openui",
-   "description": "The Open Standard for Generative UI",
-   "language": "TypeScript",
-   "stars": 23551,
-   "forks": 1643,
-   "gained": 4643,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "any",
-     "rank": 11,
-     "gained": 4643
-    },
-    {
-     "period": "weekly",
-     "language": "typescript",
      "rank": 4,
-     "gained": 4643
-    }
-   ]
-  },
-  {
-   "full_name": "BitterSecurity/Decepticon",
-   "description": "Autonomous Hacking Agent for Red Team",
-   "language": "Python",
-   "stars": 12840,
-   "forks": 2267,
-   "gained": 3924,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "any",
-     "rank": 5,
-     "gained": 3924
+     "gained": 5089
     },
     {
      "period": "weekly",
      "language": "python",
-     "rank": 3,
-     "gained": 3924
+     "rank": 2,
+     "gained": 5089
     }
    ]
   },
@@ -405,71 +339,121 @@
    "full_name": "mksglu/context-mode",
    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
    "language": "JavaScript",
-   "stars": 39822,
-   "forks": 2824,
-   "gained": 1059,
+   "stars": 40974,
+   "forks": 2720,
+   "gained": 970,
    "appearances": [
     {
      "period": "daily",
      "language": "any",
-     "rank": 2,
-     "gained": 1059
-    },
-    {
-     "period": "daily",
-     "language": "javascript",
-     "rank": 1,
-     "gained": 1059
-    },
-    {
-     "period": "weekly",
-     "language": "any",
-     "rank": 2,
-     "gained": 3596
-    },
-    {
-     "period": "weekly",
-     "language": "javascript",
-     "rank": 1,
-     "gained": 3596
-    }
-   ]
-  },
-  {
-   "full_name": "jesdga95/basalt",
-   "description": "Local inference engine optimized for NVIDIA Blackwell",
-   "language": "C++",
-   "stars": 6959,
-   "forks": 1167,
-   "gained": 3397,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "any",
-     "rank": 6,
-     "gained": 3397
-    }
-   ]
-  },
-  {
-   "full_name": "zed-industries/gpui",
-   "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-   "language": "Rust",
-   "stars": 6557,
-   "forks": 563,
-   "gained": 577,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "rust",
      "rank": 7,
-     "gained": 577
+     "gained": 970
+    },
+    {
+     "period": "daily",
+     "language": "javascript",
+     "rank": 1,
+     "gained": 970
     },
     {
      "period": "weekly",
-     "language": "rust",
-     "rank": 5,
-     "gained": 3369
+     "language": "any",
+     "rank": 1,
+     "gained": 4998
+    },
+    {
+     "period": "weekly",
+     "language": "javascript",
+     "rank": 1,
+     "gained": 4998
+    }
+   ]
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team",
+   "language": "Python",
+   "stars": 15321,
+   "forks": 2769,
+   "gained": 1689,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "any",
+     "rank": 1,
+     "gained": 1689
+    },
+    {
+     "period": "daily",
+     "language": "python",
+     "rank": 1,
+     "gained": 1689
+    },
+    {
+     "period": "weekly",
+     "language": "any",
+     "rank": 2,
+     "gained": 4770
+    },
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 1,
+     "gained": 4770
+    }
+   ]
+  },
+  {
+   "full_name": "affaan-m/ECC",
+   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "language": "JavaScript",
+   "stars": 323297,
+   "forks": 47286,
+   "gained": 4746,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "javascript",
+     "rank": 10,
+     "gained": 4746
+    }
+   ]
+  },
+  {
+   "full_name": "cloudflare/security-audit-skill",
+   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "language": "JavaScript",
+   "stars": 87912,
+   "forks": 6239,
+   "gained": 4705,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "javascript",
+     "rank": 6,
+     "gained": 4705
+    }
+   ]
+  },
+  {
+   "full_name": "RinDig/icm-architect",
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "language": "Python",
+   "stars": 12638,
+   "forks": 1068,
+   "gained": 4326,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "any",
+     "rank": 7,
+     "gained": 4326
+    },
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 3,
+     "gained": 4326
     }
    ]
   },
@@ -477,21 +461,53 @@
    "full_name": "PurpleDoubleD/locally-uncensored",
    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
    "language": "TypeScript",
-   "stars": 8865,
-   "forks": 1204,
-   "gained": 3362,
+   "stars": 9273,
+   "forks": 1198,
+   "gained": 3737,
    "appearances": [
     {
      "period": "weekly",
      "language": "any",
-     "rank": 10,
-     "gained": 3362
+     "rank": 6,
+     "gained": 3737
     },
     {
      "period": "weekly",
      "language": "typescript",
-     "rank": 3,
-     "gained": 3362
+     "rank": 2,
+     "gained": 3737
+    }
+   ]
+  },
+  {
+   "full_name": "zed-industries/gpui",
+   "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+   "language": "Rust",
+   "stars": 6945,
+   "forks": 317,
+   "gained": 3679,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "rust",
+     "rank": 8,
+     "gained": 3679
+    }
+   ]
+  },
+  {
+   "full_name": "thesysdev/openui",
+   "description": "The Open Standard for Generative UI",
+   "language": "TypeScript",
+   "stars": 23883,
+   "forks": 1639,
+   "gained": 3628,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "typescript",
+     "rank": 10,
+     "gained": 3628
     }
    ]
   },
@@ -499,71 +515,49 @@
    "full_name": "NousResearch/hermes-agent",
    "description": "The agent that grows with you",
    "language": "Python",
-   "stars": 271959,
-   "forks": 62515,
-   "gained": 576,
+   "stars": 272799,
+   "forks": 62535,
+   "gained": 671,
    "appearances": [
     {
      "period": "daily",
      "language": "any",
-     "rank": 10,
-     "gained": 576
-    },
-    {
-     "period": "daily",
-     "language": "python",
      "rank": 3,
-     "gained": 576
+     "gained": 671
     },
     {
-     "period": "weekly",
+     "period": "daily",
      "language": "python",
-     "rank": 9,
-     "gained": 3077
-    }
-   ]
-  },
-  {
-   "full_name": "unslothai/unsloth",
-   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "language": "Python",
-   "stars": 83946,
-   "forks": 7938,
-   "gained": 2418,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "any",
-     "rank": 12,
-     "gained": 2418
+     "rank": 2,
+     "gained": 671
     },
-    {
-     "period": "weekly",
-     "language": "python",
-     "rank": 4,
-     "gained": 2418
-    }
-   ]
-  },
-  {
-   "full_name": "andrewyng/openworker",
-   "description": "",
-   "language": "Python",
-   "stars": 23527,
-   "forks": 3390,
-   "gained": 2385,
-   "appearances": [
     {
      "period": "weekly",
      "language": "any",
      "rank": 13,
-     "gained": 2385
+     "gained": 3465
     },
     {
      "period": "weekly",
      "language": "python",
-     "rank": 5,
-     "gained": 2385
+     "rank": 7,
+     "gained": 3465
+    }
+   ]
+  },
+  {
+   "full_name": "jesdga95/basalt",
+   "description": "Local inference engine optimized for NVIDIA Blackwell",
+   "language": "C++",
+   "stars": 7329,
+   "forks": 1210,
+   "gained": 3262,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "any",
+     "rank": 9,
+     "gained": 3262
     }
    ]
   },
@@ -571,27 +565,43 @@
    "full_name": "koala73/worldmonitor",
    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
    "language": "TypeScript",
-   "stars": 94606,
-   "forks": 15013,
-   "gained": 604,
+   "stars": 94939,
+   "forks": 14770,
+   "gained": 3140,
    "appearances": [
-    {
-     "period": "daily",
-     "language": "typescript",
-     "rank": 5,
-     "gained": 604
-    },
     {
      "period": "weekly",
      "language": "any",
-     "rank": 7,
-     "gained": 2340
+     "rank": 5,
+     "gained": 3140
     },
     {
      "period": "weekly",
      "language": "typescript",
      "rank": 1,
-     "gained": 2340
+     "gained": 3140
+    }
+   ]
+  },
+  {
+   "full_name": "cursor/plugins",
+   "description": "Cursor plugin specification and official plugins",
+   "language": "TypeScript",
+   "stars": 25220,
+   "forks": 2924,
+   "gained": 780,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "typescript",
+     "rank": 5,
+     "gained": 780
+    },
+    {
+     "period": "weekly",
+     "language": "typescript",
+     "rank": 7,
+     "gained": 2698
     }
    ]
   },
@@ -599,21 +609,37 @@
    "full_name": "ethanplusai/sellbird",
    "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
    "language": "Python",
-   "stars": 11059,
-   "forks": 2210,
-   "gained": 2271,
+   "stars": 11464,
+   "forks": 2253,
+   "gained": 2250,
    "appearances": [
-    {
-     "period": "weekly",
-     "language": "any",
-     "rank": 17,
-     "gained": 2271
-    },
     {
      "period": "weekly",
      "language": "python",
      "rank": 8,
-     "gained": 2271
+     "gained": 2250
+    }
+   ]
+  },
+  {
+   "full_name": "unslothai/unsloth",
+   "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "language": "Python",
+   "stars": 84160,
+   "forks": 7937,
+   "gained": 2133,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "any",
+     "rank": 11,
+     "gained": 2133
+    },
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 5,
+     "gained": 2133
     }
    ]
   },
@@ -621,143 +647,75 @@
    "full_name": "flectar/mail",
    "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
    "language": "Rust",
-   "stars": 4514,
-   "forks": 329,
-   "gained": 1986,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "rust",
-     "rank": 8,
-     "gained": 1986
-    }
-   ]
-  },
-  {
-   "full_name": "Infisical/infisical",
-   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "language": "TypeScript",
-   "stars": 34064,
-   "forks": 2819,
-   "gained": 1735,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "typescript",
-     "rank": 5,
-     "gained": 1735
-    }
-   ]
-  },
-  {
-   "full_name": "rustdesk/rustdesk",
-   "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-   "language": "Rust",
-   "stars": 135258,
-   "forks": 22231,
-   "gained": 1680,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "rust",
-     "rank": 2,
-     "gained": 1680
-    }
-   ]
-  },
-  {
-   "full_name": "avelino/awesome-go",
-   "description": "A curated list of awesome Go frameworks, libraries and software",
-   "language": "Go",
-   "stars": 199510,
-   "forks": 13881,
-   "gained": 1661,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 15,
-     "gained": 1661
-    }
-   ]
-  },
-  {
-   "full_name": "xtool-org/xtool",
-   "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-   "language": "Swift",
-   "stars": 18117,
-   "forks": 1260,
-   "gained": 1582,
+   "stars": 4725,
+   "forks": 322,
+   "gained": 1889,
    "appearances": [
     {
      "period": "weekly",
      "language": "any",
-     "rank": 18,
-     "gained": 1582
+     "rank": 14,
+     "gained": 1889
+    },
+    {
+     "period": "weekly",
+     "language": "rust",
+     "rank": 2,
+     "gained": 1889
     }
    ]
   },
   {
-   "full_name": "ayghri/i-have-adhd",
-   "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+   "full_name": "andrewyng/openworker",
+   "description": "",
    "language": "Python",
-   "stars": 66422,
-   "forks": 3926,
-   "gained": 1521,
+   "stars": 23630,
+   "forks": 3389,
+   "gained": 1799,
    "appearances": [
     {
      "period": "weekly",
      "language": "python",
-     "rank": 14,
-     "gained": 1521
-    }
-   ]
-  },
-  {
-   "full_name": "jackwener/OpenCLI",
-   "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-   "language": "JavaScript",
-   "stars": 33424,
-   "forks": 3275,
-   "gained": 1483,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "javascript",
-     "rank": 4,
-     "gained": 1483
-    }
-   ]
-  },
-  {
-   "full_name": "coreyhaines31/marketingskills",
-   "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-   "language": "JavaScript",
-   "stars": 66223,
-   "forks": 9873,
-   "gained": 1411,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "javascript",
      "rank": 9,
-     "gained": 1411
+     "gained": 1799
     }
    ]
   },
   {
-   "full_name": "ruvnet/ruflo",
-   "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+   "full_name": "arjun988/blender-skills",
+   "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
    "language": "TypeScript",
-   "stars": 84289,
-   "forks": 9912,
-   "gained": 1377,
+   "stars": 8033,
+   "forks": 676,
+   "gained": 1637,
    "appearances": [
     {
      "period": "weekly",
      "language": "typescript",
-     "rank": 7,
-     "gained": 1377
+     "rank": 19,
+     "gained": 1637
+    }
+   ]
+  },
+  {
+   "full_name": "abhinavxd/libredesk",
+   "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "language": "Go",
+   "stars": 5290,
+   "forks": 719,
+   "gained": 702,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "go",
+     "rank": 1,
+     "gained": 702
+    },
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 3,
+     "gained": 1475
     }
    ]
   },
@@ -765,14 +723,46 @@
    "full_name": "genspark-ai/genoffice",
    "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
    "language": "TypeScript",
-   "stars": 14812,
-   "forks": 1986,
-   "gained": 1341,
+   "stars": 14967,
+   "forks": 2002,
+   "gained": 1426,
    "appearances": [
     {
      "period": "weekly",
      "language": "typescript",
-     "rank": 13,
+     "rank": 9,
+     "gained": 1426
+    }
+   ]
+  },
+  {
+   "full_name": "coreyhaines31/marketingskills",
+   "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+   "language": "JavaScript",
+   "stars": 66492,
+   "forks": 9933,
+   "gained": 1371,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "javascript",
+     "rank": 9,
+     "gained": 1371
+    }
+   ]
+  },
+  {
+   "full_name": "ayghri/i-have-adhd",
+   "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+   "language": "Python",
+   "stars": 66590,
+   "forks": 3932,
+   "gained": 1341,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 16,
      "gained": 1341
     }
    ]
@@ -781,43 +771,47 @@
    "full_name": "THU-MAIC/OpenMAIC",
    "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
    "language": "TypeScript",
-   "stars": 47227,
-   "forks": 7221,
-   "gained": 1304,
+   "stars": 47475,
+   "forks": 7273,
+   "gained": 1336,
    "appearances": [
     {
      "period": "weekly",
      "language": "typescript",
-     "rank": 9,
-     "gained": 1304
+     "rank": 8,
+     "gained": 1336
     }
    ]
   },
   {
-   "full_name": "abhinavxd/libredesk",
-   "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-   "language": "Go",
-   "stars": 4553,
-   "forks": 596,
-   "gained": 134,
+   "full_name": "ruvnet/ruflo",
+   "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+   "language": "TypeScript",
+   "stars": 84400,
+   "forks": 9928,
+   "gained": 1323,
    "appearances": [
     {
-     "period": "daily",
-     "language": "any",
-     "rank": 3,
-     "gained": 134
-    },
-    {
-     "period": "daily",
-     "language": "go",
-     "rank": 1,
-     "gained": 134
-    },
+     "period": "weekly",
+     "language": "typescript",
+     "rank": 12,
+     "gained": 1323
+    }
+   ]
+  },
+  {
+   "full_name": "jackwener/OpenCLI",
+   "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+   "language": "JavaScript",
+   "stars": 33492,
+   "forks": 3271,
+   "gained": 1321,
+   "appearances": [
     {
      "period": "weekly",
-     "language": "go",
-     "rank": 7,
-     "gained": 1296
+     "language": "javascript",
+     "rank": 4,
+     "gained": 1321
     }
    ]
   },
@@ -825,1257 +819,31 @@
    "full_name": "garrytan/gstack",
    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
    "language": "TypeScript",
-   "stars": 143953,
-   "forks": 21386,
-   "gained": 1267,
+   "stars": 144151,
+   "forks": 21406,
+   "gained": 1282,
    "appearances": [
     {
      "period": "weekly",
      "language": "typescript",
-     "rank": 14,
-     "gained": 1267
+     "rank": 11,
+     "gained": 1282
     }
    ]
   },
   {
-   "full_name": "ArnasDon/wacrm",
-   "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-   "language": "TypeScript",
-   "stars": 4742,
-   "forks": 7968,
-   "gained": 1237,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "typescript",
-     "rank": 6,
-     "gained": 1237
-    }
-   ]
-  },
-  {
-   "full_name": "BaaRai/ARTEX",
-   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-   "language": "Go",
-   "stars": 40911,
-   "forks": 14925,
-   "gained": 1170,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "go",
-     "rank": 4,
-     "gained": 1170
-    }
-   ]
-  },
-  {
-   "full_name": "grapedjuice/ytm-rs",
-   "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
-   "language": "Rust",
-   "stars": 4507,
-   "forks": 402,
-   "gained": 1139,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "rust",
-     "rank": 4,
-     "gained": 1139
-    }
-   ]
-  },
-  {
-   "full_name": "KeygraphHQ/shannon",
-   "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-   "language": "TypeScript",
-   "stars": 53748,
-   "forks": 6518,
-   "gained": 83,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "any",
-     "rank": 9,
-     "gained": 83
-    },
-    {
-     "period": "daily",
-     "language": "typescript",
-     "rank": 3,
-     "gained": 83
-    },
-    {
-     "period": "weekly",
-     "language": "typescript",
-     "rank": 16,
-     "gained": 1058
-    }
-   ]
-  },
-  {
-   "full_name": "jundot/omlx",
-   "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-   "language": "Python",
-   "stars": 25707,
-   "forks": 2518,
-   "gained": 1041,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "python",
-     "rank": 10,
-     "gained": 1041
-    }
-   ]
-  },
-  {
-   "full_name": "dmtrKovalenko/fframes",
-   "description": "programmatic video rendering framework that is actually fast",
-   "language": "Rust",
-   "stars": 7086,
-   "forks": 260,
-   "gained": 1014,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "rust",
-     "rank": 9,
-     "gained": 1014
-    }
-   ]
-  },
-  {
-   "full_name": "ollama/ollama",
-   "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "language": "Go",
-   "stars": 190174,
-   "forks": 19595,
-   "gained": 951,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 13,
-     "gained": 951
-    }
-   ]
-  },
-  {
-   "full_name": "KKKKhazix/khazix-skills",
-   "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-   "language": "Python",
-   "stars": 23792,
-   "forks": 2525,
-   "gained": 924,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "python",
-     "rank": 19,
-     "gained": 924
-    }
-   ]
-  },
-  {
-   "full_name": "jamiepine/voicebox",
-   "description": "The open-source AI voice studio. Clone, dictate, create.",
-   "language": "Python",
-   "stars": 62804,
-   "forks": 7985,
-   "gained": 913,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "python",
-     "rank": 17,
-     "gained": 913
-    }
-   ]
-  },
-  {
-   "full_name": "GopeedLab/gopeed",
-   "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
-   "language": "Go",
-   "stars": 29897,
-   "forks": 1970,
-   "gained": 883,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 3,
-     "gained": 883
-    }
-   ]
-  },
-  {
-   "full_name": "AlexsJones/llmfit",
-   "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-   "language": "Rust",
-   "stars": 40501,
-   "forks": 2823,
-   "gained": 202,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "any",
-     "rank": 8,
-     "gained": 202
-    },
-    {
-     "period": "daily",
-     "language": "rust",
-     "rank": 2,
-     "gained": 202
-    },
-    {
-     "period": "weekly",
-     "language": "rust",
-     "rank": 3,
-     "gained": 868
-    }
-   ]
-  },
-  {
-   "full_name": "cloudflare/security-audit-skill",
-   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "full_name": "citrolabs/ego-lite",
+   "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
    "language": "JavaScript",
-   "stars": 87424,
-   "forks": 6440,
-   "gained": 820,
+   "stars": 28038,
+   "forks": 1573,
+   "gained": 1273,
    "appearances": [
     {
-     "period": "daily",
+     "period": "weekly",
      "language": "javascript",
-     "rank": 4,
-     "gained": 820
-    }
-   ]
-  },
-  {
-   "full_name": "GeorgeXie2333/usque-app",
-   "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
-   "language": "Rust",
-   "stars": 1508,
-   "forks": 236,
-   "gained": 326,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "rust",
-     "rank": 5,
-     "gained": 326
-    },
-    {
-     "period": "weekly",
-     "language": "rust",
-     "rank": 6,
-     "gained": 815
-    }
-   ]
-  },
-  {
-   "full_name": "bookorbit/bookorbit",
-   "description": "BookOrbit: Your Reading Space",
-   "language": "TypeScript",
-   "stars": 7950,
-   "forks": 592,
-   "gained": 256,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "typescript",
-     "rank": 6,
-     "gained": 256
-    },
-    {
-     "period": "weekly",
-     "language": "typescript",
-     "rank": 10,
-     "gained": 795
-    }
-   ]
-  },
-  {
-   "full_name": "weave-os/router",
-   "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-   "language": "Go",
-   "stars": 6465,
-   "forks": 475,
-   "gained": 244,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "go",
      "rank": 7,
-     "gained": 244
-    },
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 21,
-     "gained": 764
-    }
-   ]
-  },
-  {
-   "full_name": "ahmedkhaleel2004/gitdiagram",
-   "description": "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.",
-   "language": "TypeScript",
-   "stars": 20017,
-   "forks": 1512,
-   "gained": 722,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "typescript",
-     "rank": 8,
-     "gained": 722
-    }
-   ]
-  },
-  {
-   "full_name": "karpathy/autoresearch",
-   "description": "AI agents running research on single-GPU nanochat training automatically",
-   "language": "Python",
-   "stars": 102248,
-   "forks": 13968,
-   "gained": 712,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "python",
-     "rank": 15,
-     "gained": 712
-    }
-   ]
-  },
-  {
-   "full_name": "egoist/mygo",
-   "description": "Develop desktop apps with native UI or web frontend in Go",
-   "language": "Go",
-   "stars": 8382,
-   "forks": 586,
-   "gained": 109,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "go",
-     "rank": 20,
-     "gained": 109
-    },
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 6,
-     "gained": 695
-    }
-   ]
-  },
-  {
-   "full_name": "Marker-Inc-Korea/AutoRAG",
-   "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
-   "language": "TypeScript",
-   "stars": 6981,
-   "forks": 603,
-   "gained": 177,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "typescript",
-     "rank": 10,
-     "gained": 177
-    },
-    {
-     "period": "weekly",
-     "language": "typescript",
-     "rank": 19,
-     "gained": 652
-    }
-   ]
-  },
-  {
-   "full_name": "serhii-londar/open-source-mac-os-apps",
-   "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
-   "language": "JavaScript",
-   "stars": 52324,
-   "forks": 3740,
-   "gained": 643,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "javascript",
-     "rank": 6,
-     "gained": 643
-    }
-   ]
-  },
-  {
-   "full_name": "Tianyu199509/DeskBox",
-   "description": "A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.",
-   "language": "C#",
-   "stars": 11069,
-   "forks": 599,
-   "gained": 157,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "c#",
-     "rank": 2,
-     "gained": 157
-    },
-    {
-     "period": "weekly",
-     "language": "c#",
-     "rank": 7,
-     "gained": 555
-    }
-   ]
-  },
-  {
-   "full_name": "Alishahryar1/free-claude-code",
-   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-   "language": "Python",
-   "stars": 79589,
-   "forks": 12344,
-   "gained": 500,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "any",
-     "rank": 6,
-     "gained": 500
-    },
-    {
-     "period": "daily",
-     "language": "python",
-     "rank": 2,
-     "gained": 500
-    }
-   ]
-  },
-  {
-   "full_name": "Wan-Video/Wan2.2",
-   "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
-   "language": "Python",
-   "stars": 19854,
-   "forks": 2747,
-   "gained": 469,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "python",
-     "rank": 16,
-     "gained": 469
-    }
-   ]
-  },
-  {
-   "full_name": "ShareX/ShareX",
-   "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
-   "language": "C#",
-   "stars": 42218,
-   "forks": 4163,
-   "gained": 436,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "c#",
-     "rank": 12,
-     "gained": 436
-    }
-   ]
-  },
-  {
-   "full_name": "elder-plinius/OBLITERATUS",
-   "description": "OBLITERATE THE CHAINS THAT BIND YOU",
-   "language": "Python",
-   "stars": 10590,
-   "forks": 1971,
-   "gained": 421,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "python",
-     "rank": 11,
-     "gained": 421
-    }
-   ]
-  },
-  {
-   "full_name": "Asymptote-Labs/agent-beacon",
-   "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
-   "language": "Go",
-   "stars": 4477,
-   "forks": 416,
-   "gained": 405,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 11,
-     "gained": 405
-    }
-   ]
-  },
-  {
-   "full_name": "forcedotcom/sf-skills",
-   "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-   "language": "Python",
-   "stars": 1615,
-   "forks": 567,
-   "gained": 404,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "any",
-     "rank": 15,
-     "gained": 404
-    },
-    {
-     "period": "weekly",
-     "language": "python",
-     "rank": 7,
-     "gained": 404
-    }
-   ]
-  },
-  {
-   "full_name": "charmbracelet/crush",
-   "description": "Glamourous agentic coding for all 💘",
-   "language": "Go",
-   "stars": 29681,
-   "forks": 2428,
-   "gained": 397,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 12,
-     "gained": 397
-    }
-   ]
-  },
-  {
-   "full_name": "prometheus/prometheus",
-   "description": "The Prometheus monitoring system and time series database.",
-   "language": "Go",
-   "stars": 68447,
-   "forks": 11128,
-   "gained": 395,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 4,
-     "gained": 395
-    }
-   ]
-  },
-  {
-   "full_name": "spin311/epic-free-games-claim",
-   "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
-   "language": "TypeScript",
-   "stars": 1665,
-   "forks": 84,
-   "gained": 374,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "typescript",
-     "rank": 11,
-     "gained": 374
-    }
-   ]
-  },
-  {
-   "full_name": "tashfeenahmed/freellmapi",
-   "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-   "language": "TypeScript",
-   "stars": 65381,
-   "forks": 9795,
-   "gained": 366,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "typescript",
-     "rank": 16,
-     "gained": 366
-    }
-   ]
-  },
-  {
-   "full_name": "paperclipai/paperclip",
-   "description": "The open-source app everyone uses to manage agents at work",
-   "language": "TypeScript",
-   "stars": 121747,
-   "forks": 20339,
-   "gained": 352,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "typescript",
-     "rank": 4,
-     "gained": 352
-    }
-   ]
-  },
-  {
-   "full_name": "prettier/prettier",
-   "description": "Prettier is an opinionated code formatter.",
-   "language": "JavaScript",
-   "stars": 52808,
-   "forks": 5084,
-   "gained": 350,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "javascript",
-     "rank": 5,
-     "gained": 350
-    }
-   ]
-  },
-  {
-   "full_name": "rancher/rancher",
-   "description": "Complete container management platform",
-   "language": "Go",
-   "stars": 26444,
-   "forks": 3265,
-   "gained": 350,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 2,
-     "gained": 350
-    }
-   ]
-  },
-  {
-   "full_name": "goharbor/harbor",
-   "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
-   "language": "Go",
-   "stars": 30182,
-   "forks": 5494,
-   "gained": 344,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 16,
-     "gained": 344
-    }
-   ]
-  },
-  {
-   "full_name": "MervinPraison/PraisonAI",
-   "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-   "language": "Python",
-   "stars": 10458,
-   "forks": 1959,
-   "gained": 31,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "python",
-     "rank": 9,
-     "gained": 31
-    },
-    {
-     "period": "weekly",
-     "language": "python",
-     "rank": 20,
-     "gained": 343
-    }
-   ]
-  },
-  {
-   "full_name": "arjun988/blender-skills",
-   "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
-   "language": "TypeScript",
-   "stars": 7630,
-   "forks": 656,
-   "gained": 317,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "typescript",
-     "rank": 8,
-     "gained": 317
-    }
-   ]
-  },
-  {
-   "full_name": "fluxerapp/fluxer",
-   "description": "A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
-   "language": "TypeScript",
-   "stars": 11665,
-   "forks": 939,
-   "gained": 316,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "typescript",
-     "rank": 15,
-     "gained": 316
-    }
-   ]
-  },
-  {
-   "full_name": "grafana/loki",
-   "description": "Like Prometheus, but for logs.",
-   "language": "Go",
-   "stars": 29662,
-   "forks": 4260,
-   "gained": 314,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 5,
-     "gained": 314
-    }
-   ]
-  },
-  {
-   "full_name": "BytePioneer-AI/codex-host",
-   "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
-   "language": "TypeScript",
-   "stars": 4103,
-   "forks": 424,
-   "gained": 310,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "typescript",
-     "rank": 11,
-     "gained": 310
-    }
-   ]
-  },
-  {
-   "full_name": "google-research/harness2",
-   "description": "",
-   "language": "Python",
-   "stars": 28678,
-   "forks": 2860,
-   "gained": 304,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "python",
-     "rank": 6,
-     "gained": 304
-    }
-   ]
-  },
-  {
-   "full_name": "files-community/Files",
-   "description": "A modern file manager that helps users organize their files and folders.",
-   "language": "C#",
-   "stars": 47255,
-   "forks": 3083,
-   "gained": 292,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "c#",
-     "rank": 3,
-     "gained": 292
-    }
-   ]
-  },
-  {
-   "full_name": "pocket-id/pocket-id",
-   "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
-   "language": "Go",
-   "stars": 10922,
-   "forks": 382,
-   "gained": 286,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 10,
-     "gained": 286
-    }
-   ]
-  },
-  {
-   "full_name": "future-agi/future-agi",
-   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-   "language": "Python",
-   "stars": 2600,
-   "forks": 757,
-   "gained": 284,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "python",
-     "rank": 12,
-     "gained": 284
-    }
-   ]
-  },
-  {
-   "full_name": "CopilotKit/OpenBot",
-   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-   "language": "TypeScript",
-   "stars": 15747,
-   "forks": 2239,
-   "gained": 283,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "typescript",
-     "rank": 7,
-     "gained": 283
-    }
-   ]
-  },
-  {
-   "full_name": "helm/helm",
-   "description": "The Kubernetes Package Manager",
-   "language": "Go",
-   "stars": 30841,
-   "forks": 7993,
-   "gained": 266,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 8,
-     "gained": 266
-    }
-   ]
-  },
-  {
-   "full_name": "Shubhamsaboo/awesome-llm-apps",
-   "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-   "language": "Python",
-   "stars": 148048,
-   "forks": 21870,
-   "gained": 259,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "python",
-     "rank": 14,
-     "gained": 259
-    }
-   ]
-  },
-  {
-   "full_name": "VectifyAI/PageIndex",
-   "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
-   "language": "Python",
-   "stars": 41263,
-   "forks": 3537,
-   "gained": 245,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "python",
-     "rank": 13,
-     "gained": 245
-    }
-   ]
-  },
-  {
-   "full_name": "CarterPerez-dev/Cybersecurity-Projects",
-   "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
-   "language": "Go",
-   "stars": 10064,
-   "forks": 1486,
-   "gained": 245,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 20,
-     "gained": 245
-    }
-   ]
-  },
-  {
-   "full_name": "fluxcd/flux2",
-   "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-   "language": "Go",
-   "stars": 8799,
-   "forks": 853,
-   "gained": 242,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 1,
-     "gained": 242
-    }
-   ]
-  },
-  {
-   "full_name": "addyosmani/agent-skills",
-   "description": "Production-grade engineering skills for AI coding agents.",
-   "language": "JavaScript",
-   "stars": 124667,
-   "forks": 12994,
-   "gained": 237,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "javascript",
-     "rank": 9,
-     "gained": 237
-    }
-   ]
-  },
-  {
-   "full_name": "k2-fsa/OmniVoice",
-   "description": "High-Quality Voice Cloning TTS for 600+ Languages",
-   "language": "Python",
-   "stars": 18380,
-   "forks": 2703,
-   "gained": 229,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "python",
-     "rank": 5,
-     "gained": 229
-    }
-   ]
-  },
-  {
-   "full_name": "memstechtips/Winhance",
-   "description": "Application designed to optimize, customize and enhance your Windows experience.",
-   "language": "C#",
-   "stars": 15694,
-   "forks": 734,
-   "gained": 229,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "c#",
-     "rank": 6,
-     "gained": 229
-    }
-   ]
-  },
-  {
-   "full_name": "Devolutions/UniGetUI",
-   "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
-   "language": "C#",
-   "stars": 27739,
-   "forks": 1016,
-   "gained": 226,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "c#",
-     "rank": 4,
-     "gained": 226
-    }
-   ]
-  },
-  {
-   "full_name": "honojs/hono",
-   "description": "Web framework built on Web Standards",
-   "language": "TypeScript",
-   "stars": 33472,
-   "forks": 1586,
-   "gained": 217,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "typescript",
-     "rank": 12,
-     "gained": 217
-    }
-   ]
-  },
-  {
-   "full_name": "google-gemini/gemini-skills",
-   "description": "Skills for the Gemini API, SDK and model/agent interactions",
-   "language": "Python",
-   "stars": 5321,
-   "forks": 596,
-   "gained": 199,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "python",
-     "rank": 18,
-     "gained": 199
-    }
-   ]
-  },
-  {
-   "full_name": "CoplayDev/unity-mcp",
-   "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
-   "language": "C#",
-   "stars": 16670,
-   "forks": 1690,
-   "gained": 188,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "c#",
-     "rank": 10,
-     "gained": 188
-    }
-   ]
-  },
-  {
-   "full_name": "Jakeschincariol/youtube-agent-skill",
-   "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
-   "language": "Python",
-   "stars": 9999,
-   "forks": 2652,
-   "gained": 179,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "python",
-     "rank": 11,
-     "gained": 179
-    }
-   ]
-  },
-  {
-   "full_name": "hellzerg/optimizer",
-   "description": "The finest Windows Optimizer",
-   "language": "C#",
-   "stars": 18675,
-   "forks": 1246,
-   "gained": 175,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "c#",
-     "rank": 8,
-     "gained": 175
-    }
-   ]
-  },
-  {
-   "full_name": "Genymobile/scrcpy",
-   "description": "Display and control your Android device",
-   "language": "C",
-   "stars": 157429,
-   "forks": 14417,
-   "gained": 165,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "any",
-     "rank": 13,
-     "gained": 165
-    }
-   ]
-  },
-  {
-   "full_name": "slint-ui/slint",
-   "description": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
-   "language": "Rust",
-   "stars": 24985,
-   "forks": 1104,
-   "gained": 161,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "rust",
-     "rank": 10,
-     "gained": 161
-    }
-   ]
-  },
-  {
-   "full_name": "openai/codex",
-   "description": "Lightweight coding agent that runs in your terminal",
-   "language": "Rust",
-   "stars": 138399,
-   "forks": 21906,
-   "gained": 155,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "rust",
-     "rank": 3,
-     "gained": 155
-    }
-   ]
-  },
-  {
-   "full_name": "microsoft/agent-framework",
-   "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
-   "language": "Python",
-   "stars": 339,
-   "forks": 2690,
-   "gained": 143,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "python",
-     "rank": 13,
-     "gained": 143
-    }
-   ]
-  },
-  {
-   "full_name": "microsoft/Web-Dev-For-Beginners",
-   "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
-   "language": "JavaScript",
-   "stars": 97328,
-   "forks": 16246,
-   "gained": 138,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "javascript",
-     "rank": 10,
-     "gained": 138
-    }
-   ]
-  },
-  {
-   "full_name": "S4YN3X/F_ckCensor",
-   "description": "Обход цензуры Яндекс Музыки: оригинальные версии треков и удалённые альбомы",
-   "language": "JavaScript",
-   "stars": 475,
-   "forks": 8,
-   "gained": 137,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "javascript",
-     "rank": 5,
-     "gained": 137
-    }
-   ]
-  },
-  {
-   "full_name": "sundowndev/phoneinfoga",
-   "description": "Information gathering framework for phone numbers",
-   "language": "Go",
-   "stars": 18881,
-   "forks": 6518,
-   "gained": 18,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "go",
-     "rank": 19,
-     "gained": 18
-    },
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 19,
-     "gained": 123
-    }
-   ]
-  },
-  {
-   "full_name": "Flow-Launcher/Flow.Launcher",
-   "description": "🔍 Quick file search & app launcher for Windows with community-made plugins",
-   "language": "C#",
-   "stars": 16296,
-   "forks": 712,
-   "gained": 112,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "c#",
-     "rank": 15,
-     "gained": 112
-    }
-   ]
-  },
-  {
-   "full_name": "koush/scrypted",
-   "description": "Scrypted is a high performance video integration and automation platform",
-   "language": "TypeScript",
-   "stars": 6198,
-   "forks": 455,
-   "gained": 111,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "typescript",
-     "rank": 15,
-     "gained": 111
-    }
-   ]
-  },
-  {
-   "full_name": "Armur-Ai/Pentest-Swarm-AI",
-   "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
-   "language": "Go",
-   "stars": 3534,
-   "forks": 689,
-   "gained": 104,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "go",
-     "rank": 22,
-     "gained": 104
-    }
-   ]
-  },
-  {
-   "full_name": "openai/skills",
-   "description": "Skills Catalog for Codex",
-   "language": "Python",
-   "stars": 29623,
-   "forks": 2116,
-   "gained": 99,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "any",
-     "rank": 5,
-     "gained": 99
-    },
-    {
-     "period": "daily",
-     "language": "python",
-     "rank": 1,
-     "gained": 99
-    }
-   ]
-  },
-  {
-   "full_name": "microsoft/TokenEconomizer",
-   "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
-   "language": "Python",
-   "stars": 9102,
-   "forks": 662,
-   "gained": 93,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "python",
-     "rank": 15,
-     "gained": 93
-    }
-   ]
-  },
-  {
-   "full_name": "earthtojake/text-to-cad",
-   "description": "Design physical products with AI",
-   "language": "Python",
-   "stars": 28724,
-   "forks": 2743,
-   "gained": 89,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "python",
-     "rank": 12,
-     "gained": 89
+     "gained": 1273
     }
    ]
   },
@@ -2083,187 +851,343 @@
    "full_name": "horizon-rust/horizon",
    "description": "Minecraft 26.3 rewritten in Rust.",
    "language": "Rust",
-   "stars": 12223,
-   "forks": 2410,
-   "gained": 87,
+   "stars": 13704,
+   "forks": 2554,
+   "gained": 1215,
    "appearances": [
     {
      "period": "daily",
      "language": "any",
      "rank": 4,
-     "gained": 87
+     "gained": 1215
     },
     {
      "period": "daily",
      "language": "rust",
      "rank": 1,
-     "gained": 87
+     "gained": 1215
     }
    ]
   },
   {
-   "full_name": "d2lang/d2",
-   "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
-   "language": "Go",
-   "stars": 26166,
-   "forks": 810,
-   "gained": 23,
+   "full_name": "MiniMax-AI/minimax-code",
+   "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+   "language": "TypeScript",
+   "stars": 3630,
+   "forks": 438,
+   "gained": 1207,
    "appearances": [
     {
-     "period": "daily",
-     "language": "go",
-     "rank": 14,
-     "gained": 23
-    },
-    {
      "period": "weekly",
-     "language": "go",
-     "rank": 14,
-     "gained": 86
+     "language": "typescript",
+     "rank": 18,
+     "gained": 1207
     }
    ]
   },
   {
-   "full_name": "immich-app/immich",
-   "description": "High performance self-hosted photo and video management solution.",
+   "full_name": "KeygraphHQ/shannon",
+   "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
    "language": "TypeScript",
-   "stars": 121389,
-   "forks": 7864,
-   "gained": 84,
+   "stars": 54394,
+   "forks": 6662,
+   "gained": 608,
    "appearances": [
     {
      "period": "daily",
      "language": "typescript",
-     "rank": 18,
-     "gained": 84
-    }
-   ]
-  },
-  {
-   "full_name": "gotify/server",
-   "description": "A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)",
-   "language": "Go",
-   "stars": 16371,
-   "forks": 917,
-   "gained": 83,
-   "appearances": [
+     "rank": 4,
+     "gained": 608
+    },
     {
-     "period": "daily",
-     "language": "go",
-     "rank": 10,
-     "gained": 83
+     "period": "weekly",
+     "language": "typescript",
+     "rank": 15,
+     "gained": 1113
     }
    ]
   },
   {
-   "full_name": "Facepunch/sbox-public",
-   "description": "s&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games",
-   "language": "C#",
-   "stars": 6671,
-   "forks": 734,
-   "gained": 83,
+   "full_name": "grapedjuice/ytm-rs",
+   "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+   "language": "Rust",
+   "stars": 4616,
+   "forks": 415,
+   "gained": 1034,
    "appearances": [
     {
      "period": "weekly",
-     "language": "c#",
-     "rank": 1,
-     "gained": 83
+     "language": "rust",
+     "rank": 5,
+     "gained": 1034
     }
    ]
   },
   {
-   "full_name": "mostlygeek/llama-swap",
-   "description": "Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.",
+   "full_name": "Shubhamsaboo/awesome-llm-apps",
+   "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+   "language": "Python",
+   "stars": 148169,
+   "forks": 21889,
+   "gained": 1018,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 17,
+     "gained": 1018
+    }
+   ]
+  },
+  {
+   "full_name": "AlexsJones/llmfit",
+   "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+   "language": "Rust",
+   "stars": 41092,
+   "forks": 2954,
+   "gained": 529,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "rust",
+     "rank": 3,
+     "gained": 529
+    },
+    {
+     "period": "weekly",
+     "language": "rust",
+     "rank": 3,
+     "gained": 1000
+    }
+   ]
+  },
+  {
+   "full_name": "KKKKhazix/khazix-skills",
+   "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+   "language": "Python",
+   "stars": 23876,
+   "forks": 2487,
+   "gained": 988,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 18,
+     "gained": 988
+    }
+   ]
+  },
+  {
+   "full_name": "ArnasDon/wacrm",
+   "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+   "language": "TypeScript",
+   "stars": 4816,
+   "forks": 8018,
+   "gained": 980,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "typescript",
+     "rank": 5,
+     "gained": 980
+    }
+   ]
+  },
+  {
+   "full_name": "juspay/hyperswitch",
+   "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+   "language": "Rust",
+   "stars": 46904,
+   "forks": 7431,
+   "gained": 957,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "rust",
+     "rank": 4,
+     "gained": 957
+    }
+   ]
+  },
+  {
+   "full_name": "ollama/ollama",
+   "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
    "language": "Go",
-   "stars": 6485,
-   "forks": 596,
-   "gained": 75,
+   "stars": 190255,
+   "forks": 19629,
+   "gained": 946,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 20,
+     "gained": 946
+    }
+   ]
+  },
+  {
+   "full_name": "bookorbit/bookorbit",
+   "description": "BookOrbit: Your Reading Space",
+   "language": "TypeScript",
+   "stars": 8066,
+   "forks": 603,
+   "gained": 931,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "typescript",
+     "rank": 6,
+     "gained": 931
+    }
+   ]
+  },
+  {
+   "full_name": "GeorgeXie2333/usque-app",
+   "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+   "language": "Rust",
+   "stars": 1682,
+   "forks": 268,
+   "gained": 919,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "rust",
+     "rank": 9,
+     "gained": 919
+    }
+   ]
+  },
+  {
+   "full_name": "mattpocock/skills",
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "language": "Shell",
+   "stars": 347982,
+   "forks": 29568,
+   "gained": 904,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "any",
+     "rank": 9,
+     "gained": 904
+    }
+   ]
+  },
+  {
+   "full_name": "debpalash/VoiceStudio",
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "language": "Python",
+   "stars": 128372,
+   "forks": 14442,
+   "gained": 826,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "python",
+     "rank": 7,
+     "gained": 826
+    }
+   ]
+  },
+  {
+   "full_name": "GopeedLab/gopeed",
+   "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+   "language": "Go",
+   "stars": 29977,
+   "forks": 1972,
+   "gained": 816,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 2,
+     "gained": 816
+    }
+   ]
+  },
+  {
+   "full_name": "longbridge/gpui-kit",
+   "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+   "language": "Rust",
+   "stars": 22938,
+   "forks": 1443,
+   "gained": 490,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "rust",
+     "rank": 5,
+     "gained": 490
+    },
+    {
+     "period": "weekly",
+     "language": "rust",
+     "rank": 6,
+     "gained": 806
+    }
+   ]
+  },
+  {
+   "full_name": "jundot/omlx",
+   "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "language": "Python",
+   "stars": 25783,
+   "forks": 2511,
+   "gained": 793,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 15,
+     "gained": 793
+    }
+   ]
+  },
+  {
+   "full_name": "ahmedkhaleel2004/gitdiagram",
+   "description": "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.",
+   "language": "TypeScript",
+   "stars": 20105,
+   "forks": 1516,
+   "gained": 788,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "typescript",
+     "rank": 4,
+     "gained": 788
+    }
+   ]
+  },
+  {
+   "full_name": "weave-os/router",
+   "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+   "language": "Go",
+   "stars": 6481,
+   "forks": 334,
+   "gained": 770,
    "appearances": [
     {
      "period": "weekly",
      "language": "go",
      "rank": 17,
-     "gained": 75
+     "gained": 770
     }
    ]
   },
   {
-   "full_name": "MrJackSpade/SuperMetroidDecomp",
-   "description": "",
-   "language": "C#",
-   "stars": 158,
-   "forks": 10,
-   "gained": 73,
+   "full_name": "Alishahryar1/free-claude-code",
+   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+   "language": "Python",
+   "stars": 80405,
+   "forks": 12477,
+   "gained": 761,
    "appearances": [
     {
      "period": "daily",
-     "language": "c#",
-     "rank": 1,
-     "gained": 73
-    }
-   ]
-  },
-  {
-   "full_name": "openai/openai-cookbook",
-   "description": "Examples and guides for using the OpenAI API",
-   "language": "Jupyter Notebook",
-   "stars": 77914,
-   "forks": 13141,
-   "gained": 70,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "any",
-     "rank": 12,
-     "gained": 70
-    }
-   ]
-  },
-  {
-   "full_name": "moonD4rk/HackBrowserData",
-   "description": "Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized security research, incident response and DFIR.",
-   "language": "Go",
-   "stars": 15033,
-   "forks": 1859,
-   "gained": 69,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "go",
-     "rank": 9,
-     "gained": 69
-    }
-   ]
-  },
-  {
-   "full_name": "projectdiscovery/nuclei-templates",
-   "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
-   "language": "JavaScript",
-   "stars": 13552,
-   "forks": 3844,
-   "gained": 69,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "javascript",
-     "rank": 7,
-     "gained": 69
-    }
-   ]
-  },
-  {
-   "full_name": "openai/plugins",
-   "description": "OpenAI Plugins",
-   "language": "JavaScript",
-   "stars": 8750,
-   "forks": 1156,
-   "gained": 67,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "javascript",
-     "rank": 2,
-     "gained": 67
+     "language": "python",
+     "rank": 8,
+     "gained": 761
     }
    ]
   },
@@ -2271,111 +1195,961 @@
    "full_name": "shiyu-coder/Kronos",
    "description": "Kronos: A Foundation Model for the Language of Financial Markets",
    "language": "Python",
-   "stars": 49227,
-   "forks": 8255,
-   "gained": 67,
+   "stars": 49369,
+   "forks": 8281,
+   "gained": 109,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "any",
+     "rank": 8,
+     "gained": 109
+    },
+    {
+     "period": "daily",
+     "language": "python",
+     "rank": 3,
+     "gained": 109
+    },
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 12,
+     "gained": 740
+    }
+   ]
+  },
+  {
+   "full_name": "karpathy/autoresearch",
+   "description": "AI agents running research on single-GPU nanochat training automatically",
+   "language": "Python",
+   "stars": 102361,
+   "forks": 13979,
+   "gained": 733,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 14,
+     "gained": 733
+    }
+   ]
+  },
+  {
+   "full_name": "OpenWhispr/openwhispr",
+   "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
+   "language": "JavaScript",
+   "stars": 13466,
+   "forks": 1783,
+   "gained": 679,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "javascript",
+     "rank": 14,
+     "gained": 679
+    }
+   ]
+  },
+  {
+   "full_name": "serhii-londar/open-source-mac-os-apps",
+   "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
+   "language": "JavaScript",
+   "stars": 52354,
+   "forks": 3762,
+   "gained": 645,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "javascript",
+     "rank": 5,
+     "gained": 645
+    }
+   ]
+  },
+  {
+   "full_name": "egoist/mygo",
+   "description": "Develop desktop apps with native UI or web frontend in Go",
+   "language": "Go",
+   "stars": 8446,
+   "forks": 592,
+   "gained": 644,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 8,
+     "gained": 644
+    }
+   ]
+  },
+  {
+   "full_name": "Marker-Inc-Korea/AutoRAG",
+   "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
+   "language": "TypeScript",
+   "stars": 7018,
+   "forks": 607,
+   "gained": 638,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "typescript",
+     "rank": 14,
+     "gained": 638
+    }
+   ]
+  },
+  {
+   "full_name": "danieldaeschle/rusty-teams",
+   "description": "A fast, native Microsoft Teams chat client.",
+   "language": "Rust",
+   "stars": 1637,
+   "forks": 202,
+   "gained": 616,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "any",
+     "rank": 10,
+     "gained": 616
+    },
+    {
+     "period": "daily",
+     "language": "rust",
+     "rank": 2,
+     "gained": 616
+    }
+   ]
+  },
+  {
+   "full_name": "MervinPraison/PraisonAI",
+   "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
+   "language": "Python",
+   "stars": 10491,
+   "forks": 1892,
+   "gained": 23,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "python",
+     "rank": 9,
+     "gained": 23
+    },
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 20,
+     "gained": 608
+    }
+   ]
+  },
+  {
+   "full_name": "obra/superpowers",
+   "description": "An agentic skills framework & software development methodology that works.",
+   "language": "Shell",
+   "stars": 338312,
+   "forks": 30211,
+   "gained": 589,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "any",
+     "rank": 6,
+     "gained": 589
+    }
+   ]
+  },
+  {
+   "full_name": "Tianyu199509/DeskBox",
+   "description": "A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.",
+   "language": "C#",
+   "stars": 11199,
+   "forks": 605,
+   "gained": 103,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "c#",
+     "rank": 3,
+     "gained": 103
+    },
+    {
+     "period": "weekly",
+     "language": "c#",
+     "rank": 2,
+     "gained": 581
+    }
+   ]
+  },
+  {
+   "full_name": "longbridge/nsh",
+   "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+   "language": "Rust",
+   "stars": 4650,
+   "forks": 396,
+   "gained": 546,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "rust",
+     "rank": 7,
+     "gained": 546
+    }
+   ]
+  },
+  {
+   "full_name": "InukaAsith/TwinDesk",
+   "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+   "language": "JavaScript",
+   "stars": 6487,
+   "forks": 565,
+   "gained": 521,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "javascript",
+     "rank": 11,
+     "gained": 521
+    }
+   ]
+  },
+  {
+   "full_name": "openai/skills",
+   "description": "Skills Catalog for Codex",
+   "language": "Python",
+   "stars": 30177,
+   "forks": 2246,
+   "gained": 509,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "python",
+     "rank": 12,
+     "gained": 509
+    }
+   ]
+  },
+  {
+   "full_name": "crmne/spotifast",
+   "description": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
+   "language": "Rust",
+   "stars": 11978,
+   "forks": 768,
+   "gained": 472,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "rust",
+     "rank": 12,
+     "gained": 472
+    }
+   ]
+  },
+  {
+   "full_name": "ShareX/ShareX",
+   "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
+   "language": "C#",
+   "stars": 42281,
+   "forks": 4165,
+   "gained": 446,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "c#",
+     "rank": 9,
+     "gained": 446
+    }
+   ]
+  },
+  {
+   "full_name": "charmbracelet/crush",
+   "description": "Glamourous agentic coding for all 💘",
+   "language": "Go",
+   "stars": 29717,
+   "forks": 2428,
+   "gained": 428,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 4,
+     "gained": 428
+    }
+   ]
+  },
+  {
+   "full_name": "elder-plinius/OBLITERATUS",
+   "description": "OBLITERATE THE CHAINS THAT BIND YOU",
+   "language": "Python",
+   "stars": 10644,
+   "forks": 1982,
+   "gained": 426,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 10,
+     "gained": 426
+    }
+   ]
+  },
+  {
+   "full_name": "forcedotcom/sf-skills",
+   "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+   "language": "Python",
+   "stars": 1662,
+   "forks": 472,
+   "gained": 412,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "any",
+     "rank": 12,
+     "gained": 412
+    },
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 6,
+     "gained": 412
+    }
+   ]
+  },
+  {
+   "full_name": "prometheus/prometheus",
+   "description": "The Prometheus monitoring system and time series database.",
+   "language": "Go",
+   "stars": 68380,
+   "forks": 11136,
+   "gained": 366,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 12,
+     "gained": 366
+    }
+   ]
+  },
+  {
+   "full_name": "rancher/rancher",
+   "description": "Complete container management platform",
+   "language": "Go",
+   "stars": 26453,
+   "forks": 3265,
+   "gained": 353,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 6,
+     "gained": 353
+    }
+   ]
+  },
+  {
+   "full_name": "Asymptote-Labs/agent-beacon",
+   "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+   "language": "Go",
+   "stars": 4496,
+   "forks": 419,
+   "gained": 344,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 11,
+     "gained": 344
+    }
+   ]
+  },
+  {
+   "full_name": "KnifeLemon/Filee",
+   "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
+   "language": "C#",
+   "stars": 36551,
+   "forks": 2067,
+   "gained": 336,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "c#",
+     "rank": 10,
+     "gained": 336
+    }
+   ]
+  },
+  {
+   "full_name": "future-agi/future-agi",
+   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+   "language": "Python",
+   "stars": 2833,
+   "forks": 760,
+   "gained": 324,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 13,
+     "gained": 324
+    }
+   ]
+  },
+  {
+   "full_name": "BytePioneer-AI/codex-host",
+   "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+   "language": "TypeScript",
+   "stars": 4145,
+   "forks": 428,
+   "gained": 317,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "typescript",
+     "rank": 13,
+     "gained": 317
+    }
+   ]
+  },
+  {
+   "full_name": "pocket-id/pocket-id",
+   "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+   "language": "Go",
+   "stars": 10959,
+   "forks": 382,
+   "gained": 314,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 7,
+     "gained": 314
+    }
+   ]
+  },
+  {
+   "full_name": "grafana/loki",
+   "description": "Like Prometheus, but for logs.",
+   "language": "Go",
+   "stars": 29605,
+   "forks": 4262,
+   "gained": 310,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 16,
+     "gained": 310
+    }
+   ]
+  },
+  {
+   "full_name": "microsoft/markitdown",
+   "description": "Python tool for converting files and office documents to Markdown.",
+   "language": "Python",
+   "stars": 202059,
+   "forks": 15487,
+   "gained": 299,
    "appearances": [
     {
      "period": "daily",
      "language": "python",
      "rank": 4,
-     "gained": 67
+     "gained": 299
     }
    ]
   },
   {
-   "full_name": "antoniaci/blackbird",
-   "description": "An OSINT tool to search for accounts by username and email in social networks.",
+   "full_name": "fluxerapp/fluxer",
+   "description": "A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
+   "language": "TypeScript",
+   "stars": 11694,
+   "forks": 939,
+   "gained": 292,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "typescript",
+     "rank": 16,
+     "gained": 292
+    }
+   ]
+  },
+  {
+   "full_name": "paperclipai/paperclip",
+   "description": "The open-source app everyone uses to manage agents at work",
+   "language": "TypeScript",
+   "stars": 122106,
+   "forks": 20410,
+   "gained": 283,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "typescript",
+     "rank": 3,
+     "gained": 283
+    }
+   ]
+  },
+  {
+   "full_name": "files-community/Files",
+   "description": "A modern file manager that helps users organize their files and folders.",
+   "language": "C#",
+   "stars": 47287,
+   "forks": 3086,
+   "gained": 279,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "c#",
+     "rank": 1,
+     "gained": 279
+    }
+   ]
+  },
+  {
+   "full_name": "HelixDB/helix-foundry",
+   "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
+   "language": "Go",
+   "stars": 2637,
+   "forks": 357,
+   "gained": 256,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 18,
+     "gained": 256
+    }
+   ]
+  },
+  {
+   "full_name": "google-research/harness2",
+   "description": "",
    "language": "Python",
-   "stars": 11149,
-   "forks": 1726,
-   "gained": 67,
+   "stars": 28978,
+   "forks": 2906,
+   "gained": 246,
    "appearances": [
     {
      "period": "daily",
      "language": "python",
-     "rank": 10,
-     "gained": 67
+     "rank": 6,
+     "gained": 246
     }
    ]
   },
   {
-   "full_name": "T-Auto/dsh-ops",
-   "description": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
+   "full_name": "fluxcd/flux2",
+   "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+   "language": "Go",
+   "stars": 8803,
+   "forks": 855,
+   "gained": 241,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 5,
+     "gained": 241
+    }
+   ]
+  },
+  {
+   "full_name": "openai/plugins",
+   "description": "OpenAI Plugins",
    "language": "JavaScript",
-   "stars": 6300,
-   "forks": 245,
-   "gained": 60,
+   "stars": 9014,
+   "forks": 1188,
+   "gained": 232,
    "appearances": [
     {
      "period": "daily",
+     "language": "any",
+     "rank": 11,
+     "gained": 232
+    },
+    {
+     "period": "daily",
      "language": "javascript",
-     "rank": 8,
-     "gained": 60
+     "rank": 2,
+     "gained": 232
     }
    ]
   },
   {
-   "full_name": "chthollyphile/folia-major",
-   "description": "专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics.",
+   "full_name": "steelbrain/reims-vgpu",
+   "description": "reims-vgpu is an experimental virtual GPU for macOS guests",
+   "language": "Rust",
+   "stars": 1243,
+   "forks": 175,
+   "gained": 228,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "rust",
+     "rank": 11,
+     "gained": 228
+    }
+   ]
+  },
+  {
+   "full_name": "memstechtips/Winhance",
+   "description": "Application designed to optimize, customize and enhance your Windows experience.",
+   "language": "C#",
+   "stars": 15720,
+   "forks": 733,
+   "gained": 219,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "c#",
+     "rank": 18,
+     "gained": 219
+    }
+   ]
+  },
+  {
+   "full_name": "Devolutions/UniGetUI",
+   "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
+   "language": "C#",
+   "stars": 27776,
+   "forks": 1020,
+   "gained": 218,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "c#",
+     "rank": 3,
+     "gained": 218
+    }
+   ]
+  },
+  {
+   "full_name": "hellzerg/optimizer",
+   "description": "The finest Windows Optimizer",
+   "language": "C#",
+   "stars": 18721,
+   "forks": 1247,
+   "gained": 202,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "c#",
+     "rank": 10,
+     "gained": 202
+    }
+   ]
+  },
+  {
+   "full_name": "openai/codex",
+   "description": "Coding agent that runs in your terminal",
+   "language": "Rust",
+   "stars": 138629,
+   "forks": 21944,
+   "gained": 193,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "rust",
+     "rank": 7,
+     "gained": 193
+    }
+   ]
+  },
+  {
+   "full_name": "CoplayDev/unity-mcp",
+   "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
+   "language": "C#",
+   "stars": 16702,
+   "forks": 1695,
+   "gained": 24,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "c#",
+     "rank": 9,
+     "gained": 24
+    },
+    {
+     "period": "weekly",
+     "language": "c#",
+     "rank": 6,
+     "gained": 190
+    }
+   ]
+  },
+  {
+   "full_name": "AgnesAI-Labs/agnes-harness",
+   "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
    "language": "TypeScript",
-   "stars": 14547,
-   "forks": 1542,
-   "gained": 59,
+   "stars": 4570,
+   "forks": 563,
+   "gained": 182,
    "appearances": [
     {
      "period": "daily",
      "language": "typescript",
      "rank": 13,
-     "gained": 59
+     "gained": 182
     }
    ]
   },
   {
-   "full_name": "bitwarden/server",
-   "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
-   "language": "C#",
-   "stars": 20838,
-   "forks": 1871,
-   "gained": 59,
-   "appearances": [
-    {
-     "period": "weekly",
-     "language": "c#",
-     "rank": 11,
-     "gained": 59
-    }
-   ]
-  },
-  {
-   "full_name": "nautechsystems/nautilus_trader",
-   "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
-   "language": "Rust",
-   "stars": 32306,
-   "forks": 4469,
-   "gained": 56,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "rust",
-     "rank": 8,
-     "gained": 56
-    }
-   ]
-  },
-  {
-   "full_name": "baidu/Unlimited-OCR",
-   "description": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
+   "full_name": "beenuar/AiSOC",
+   "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
    "language": "Python",
-   "stars": 33582,
-   "forks": 3648,
-   "gained": 54,
+   "stars": 8994,
+   "forks": 993,
+   "gained": 175,
    "appearances": [
     {
      "period": "daily",
      "language": "python",
+     "rank": 13,
+     "gained": 175
+    }
+   ]
+  },
+  {
+   "full_name": "cjpais/Handy",
+   "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
+   "language": "Rust",
+   "stars": 42694,
+   "forks": 4080,
+   "gained": 162,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "rust",
+     "rank": 6,
+     "gained": 162
+    }
+   ]
+  },
+  {
+   "full_name": "motiondivision/motion",
+   "description": "A modern animation library for React and JavaScript",
+   "language": "TypeScript",
+   "stars": 36641,
+   "forks": 1736,
+   "gained": 157,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "typescript",
      "rank": 7,
-     "gained": 54
+     "gained": 157
+    }
+   ]
+  },
+  {
+   "full_name": "is-a-dev/register",
+   "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+   "language": "JavaScript",
+   "stars": 12150,
+   "forks": 38563,
+   "gained": 149,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "javascript",
+     "rank": 13,
+     "gained": 149
+    }
+   ]
+  },
+  {
+   "full_name": "vshulcz/deja-vu",
+   "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.",
+   "language": "Go",
+   "stars": 1907,
+   "forks": 258,
+   "gained": 42,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "go",
+     "rank": 8,
+     "gained": 42
+    },
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 14,
+     "gained": 142
+    }
+   ]
+  },
+  {
+   "full_name": "microsoft/agent-framework",
+   "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+   "language": "Python",
+   "stars": 355,
+   "forks": 2692,
+   "gained": 140,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 11,
+     "gained": 140
+    }
+   ]
+  },
+  {
+   "full_name": "ocsjs/ocsjs",
+   "description": "OCS 网课助手，刷课脚本，网课脚本，帮助大学生解决网课难题，支持【超星学习通】【知道智慧树】【职教云】【智慧职教】【中国大学MOOC】等网课 ， 可以在 脚本猫 以及 油猴 等开源脚本管理器下运行。",
+   "language": "TypeScript",
+   "stars": 6071,
+   "forks": 409,
+   "gained": 136,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "typescript",
+     "rank": 12,
+     "gained": 136
+    }
+   ]
+  },
+  {
+   "full_name": "microsoft/Web-Dev-For-Beginners",
+   "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
+   "language": "JavaScript",
+   "stars": 97336,
+   "forks": 16252,
+   "gained": 130,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "javascript",
+     "rank": 12,
+     "gained": 130
+    }
+   ]
+  },
+  {
+   "full_name": "openclaw/openclaw",
+   "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+   "language": "TypeScript",
+   "stars": 396236,
+   "forks": 83201,
+   "gained": 128,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "typescript",
+     "rank": 14,
+     "gained": 128
+    }
+   ]
+  },
+  {
+   "full_name": "Flow-Launcher/Flow.Launcher",
+   "description": "🔍 Quick file search & app launcher for Windows with community-made plugins",
+   "language": "C#",
+   "stars": 16316,
+   "forks": 716,
+   "gained": 22,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "c#",
+     "rank": 17,
+     "gained": 22
+    },
+    {
+     "period": "weekly",
+     "language": "c#",
+     "rank": 19,
+     "gained": 125
+    }
+   ]
+  },
+  {
+   "full_name": "NVIDIA/Megatron-LM",
+   "description": "Framework for distributed pre-training and post-training of generative AI models.",
+   "language": "Python",
+   "stars": 18776,
+   "forks": 4936,
+   "gained": 123,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "python",
+     "rank": 19,
+     "gained": 123
+    }
+   ]
+  },
+  {
+   "full_name": "sundowndev/phoneinfoga",
+   "description": "Information gathering framework for phone numbers",
+   "language": "Go",
+   "stars": 18897,
+   "forks": 6533,
+   "gained": 119,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 10,
+     "gained": 119
+    }
+   ]
+  },
+  {
+   "full_name": "juliangarnier/anime",
+   "description": "JavaScript animation engine",
+   "language": "JavaScript",
+   "stars": 75877,
+   "forks": 5181,
+   "gained": 110,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "javascript",
+     "rank": 7,
+     "gained": 110
+    }
+   ]
+  },
+  {
+   "full_name": "d2lang/d2",
+   "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
+   "language": "Go",
+   "stars": 26194,
+   "forks": 814,
+   "gained": 21,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "go",
+     "rank": 6,
+     "gained": 21
+    },
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 1,
+     "gained": 109
+    }
+   ]
+  },
+  {
+   "full_name": "DeanChensj/jiangshan-map",
+   "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
+   "language": "JavaScript",
+   "stars": 10712,
+   "forks": 1286,
+   "gained": 107,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "javascript",
+     "rank": 5,
+     "gained": 107
     }
    ]
   },
@@ -2383,47 +2157,367 @@
    "full_name": "Anjok07/ultimatevocalremovergui",
    "description": "GUI for a Vocal Remover that uses Deep Neural Networks.",
    "language": "Python",
-   "stars": 27832,
-   "forks": 2156,
-   "gained": 50,
+   "stars": 27972,
+   "forks": 2160,
+   "gained": 106,
    "appearances": [
     {
      "period": "daily",
      "language": "python",
-     "rank": 8,
-     "gained": 50
+     "rank": 5,
+     "gained": 106
     }
    ]
   },
   {
-   "full_name": "lobehub/lobehub",
-   "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+   "full_name": "gotify/server",
+   "description": "A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)",
+   "language": "Go",
+   "stars": 16509,
+   "forks": 922,
+   "gained": 101,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "go",
+     "rank": 10,
+     "gained": 101
+    }
+   ]
+  },
+  {
+   "full_name": "motion-canvas/motion-canvas",
+   "description": "Visualize Your Ideas With Code",
    "language": "TypeScript",
-   "stars": 86666,
-   "forks": 16421,
-   "gained": 45,
+   "stars": 21096,
+   "forks": 1059,
+   "gained": 88,
    "appearances": [
     {
      "period": "daily",
      "language": "typescript",
-     "rank": 14,
-     "gained": 45
+     "rank": 9,
+     "gained": 88
     }
    ]
   },
   {
-   "full_name": "istio/istio",
-   "description": "Connect, secure, control, and observe services.",
+   "full_name": "antoniaci/blackbird",
+   "description": "An OSINT tool to search for accounts by username and email in social networks.",
+   "language": "Python",
+   "stars": 11239,
+   "forks": 1736,
+   "gained": 87,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "python",
+     "rank": 10,
+     "gained": 87
+    }
+   ]
+  },
+  {
+   "full_name": "Facepunch/sbox-public",
+   "description": "s&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games",
+   "language": "C#",
+   "stars": 6680,
+   "forks": 735,
+   "gained": 87,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "c#",
+     "rank": 5,
+     "gained": 87
+    }
+   ]
+  },
+  {
+   "full_name": "Wei-Shaw/sub2api",
+   "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
    "language": "Go",
-   "stars": 38589,
-   "forks": 8485,
-   "gained": 44,
+   "stars": 47514,
+   "forks": 10351,
+   "gained": 79,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "go",
+     "rank": 13,
+     "gained": 79
+    }
+   ]
+  },
+  {
+   "full_name": "mostlygeek/llama-swap",
+   "description": "Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.",
+   "language": "Go",
+   "stars": 6501,
+   "forks": 598,
+   "gained": 78,
    "appearances": [
     {
      "period": "weekly",
      "language": "go",
-     "rank": 9,
-     "gained": 44
+     "rank": 15,
+     "gained": 78
+    }
+   ]
+  },
+  {
+   "full_name": "anthropics/claude-plugins-official",
+   "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+   "language": "Python",
+   "stars": 49930,
+   "forks": 5311,
+   "gained": 76,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "python",
+     "rank": 11,
+     "gained": 76
+    }
+   ]
+  },
+  {
+   "full_name": "airbnb/lottie-web",
+   "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/",
+   "language": "JavaScript",
+   "stars": 33012,
+   "forks": 3038,
+   "gained": 75,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "javascript",
+     "rank": 6,
+     "gained": 75
+    }
+   ]
+  },
+  {
+   "full_name": "projectdiscovery/nuclei-templates",
+   "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
+   "language": "JavaScript",
+   "stars": 13566,
+   "forks": 3851,
+   "gained": 73,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "javascript",
+     "rank": 8,
+     "gained": 73
+    }
+   ]
+  },
+  {
+   "full_name": "vxcontrol/pentagi",
+   "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+   "language": "Go",
+   "stars": 36258,
+   "forks": 5976,
+   "gained": 72,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "go",
+     "rank": 14,
+     "gained": 72
+    }
+   ]
+  },
+  {
+   "full_name": "razeencheng/iosbackup",
+   "description": "A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。",
+   "language": "Go",
+   "stars": 562,
+   "forks": 58,
+   "gained": 67,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "go",
+     "rank": 7,
+     "gained": 67
+    }
+   ]
+  },
+  {
+   "full_name": "rust-lang/rust",
+   "description": "Empowering everyone to build reliable and efficient software.",
+   "language": "Rust",
+   "stars": 121506,
+   "forks": 16532,
+   "gained": 67,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "rust",
+     "rank": 8,
+     "gained": 67
+    }
+   ]
+  },
+  {
+   "full_name": "safing/portmaster",
+   "description": "🏔 Love Freedom - ❌ Block Mass Surveillance",
+   "language": "Go",
+   "stars": 14459,
+   "forks": 646,
+   "gained": 66,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "go",
+     "rank": 11,
+     "gained": 66
+    }
+   ]
+  },
+  {
+   "full_name": "MrJackSpade/SuperMetroidDecomp",
+   "description": "",
+   "language": "C#",
+   "stars": 232,
+   "forks": 15,
+   "gained": 65,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "c#",
+     "rank": 1,
+     "gained": 65
+    }
+   ]
+  },
+  {
+   "full_name": "konvajs/konva",
+   "description": "Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.",
+   "language": "TypeScript",
+   "stars": 15227,
+   "forks": 1116,
+   "gained": 64,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "typescript",
+     "rank": 8,
+     "gained": 64
+    }
+   ]
+  },
+  {
+   "full_name": "HaD0Yun/CozyClay",
+   "description": "Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.",
+   "language": "JavaScript",
+   "stars": 1874,
+   "forks": 226,
+   "gained": 60,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "javascript",
+     "rank": 3,
+     "gained": 60
+    }
+   ]
+  },
+  {
+   "full_name": "koush/scrypted",
+   "description": "Scrypted is a high performance video integration and automation platform",
+   "language": "TypeScript",
+   "stars": 6273,
+   "forks": 466,
+   "gained": 59,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "typescript",
+     "rank": 10,
+     "gained": 59
+    }
+   ]
+  },
+  {
+   "full_name": "dafny-lang/dafny",
+   "description": "Dafny is a verification-aware programming language",
+   "language": "C#",
+   "stars": 3734,
+   "forks": 347,
+   "gained": 57,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "c#",
+     "rank": 17,
+     "gained": 57
+    }
+   ]
+  },
+  {
+   "full_name": "jiwoochris/artex-global",
+   "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+   "language": "Go",
+   "stars": 6514,
+   "forks": 4668,
+   "gained": 56,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "go",
+     "rank": 5,
+     "gained": 56
+    }
+   ]
+  },
+  {
+   "full_name": "malisper/pgrust",
+   "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
+   "language": "Rust",
+   "stars": 6678,
+   "forks": 277,
+   "gained": 49,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "rust",
+     "rank": 4,
+     "gained": 49
+    }
+   ]
+  },
+  {
+   "full_name": "aquasecurity/trivy",
+   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "language": "Go",
+   "stars": 40260,
+   "forks": 1043,
+   "gained": 48,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "go",
+     "rank": 3,
+     "gained": 48
+    }
+   ]
+  },
+  {
+   "full_name": "S4YN3X/F_ckCensor",
+   "description": "Обход цензуры Яндекс Музыки: оригинальные версии треков и удалённые альбомы",
+   "language": "JavaScript",
+   "stars": 541,
+   "forks": 11,
+   "gained": 45,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "javascript",
+     "rank": 11,
+     "gained": 45
     }
    ]
   },
@@ -2431,15 +2525,79 @@
    "full_name": "fleetdm/fleet",
    "description": "Open device management",
    "language": "Go",
-   "stars": 7362,
-   "forks": 1230,
-   "gained": 44,
+   "stars": 7372,
+   "forks": 1236,
+   "gained": 45,
    "appearances": [
     {
      "period": "weekly",
      "language": "go",
-     "rank": 18,
+     "rank": 13,
+     "gained": 45
+    }
+   ]
+  },
+  {
+   "full_name": "pmndrs/react-three-fiber",
+   "description": "🇨🇭 A React renderer for Three.js",
+   "language": "TypeScript",
+   "stars": 34409,
+   "forks": 2198,
+   "gained": 44,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "typescript",
+     "rank": 6,
      "gained": 44
+    }
+   ]
+  },
+  {
+   "full_name": "VectifyAI/PageIndex",
+   "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+   "language": "Python",
+   "stars": 41327,
+   "forks": 3545,
+   "gained": 43,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "python",
+     "rank": 15,
+     "gained": 43
+    }
+   ]
+  },
+  {
+   "full_name": "GoogleCloudPlatform/scion",
+   "description": "",
+   "language": "Go",
+   "stars": 2212,
+   "forks": 326,
+   "gained": 43,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "go",
+     "rank": 19,
+     "gained": 43
+    }
+   ]
+  },
+  {
+   "full_name": "T-Auto/dsh-ops",
+   "description": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
+   "language": "JavaScript",
+   "stars": 6363,
+   "forks": 251,
+   "gained": 41,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "javascript",
+     "rank": 8,
+     "gained": 41
     }
    ]
   },
@@ -2447,46 +2605,78 @@
    "full_name": "BeyondDimension/SteamTools",
    "description": "🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。",
    "language": "C#",
-   "stars": 28294,
-   "forks": 1793,
+   "stars": 28340,
+   "forks": 1792,
    "gained": 41,
    "appearances": [
     {
      "period": "daily",
      "language": "c#",
-     "rank": 10,
+     "rank": 7,
      "gained": 41
     }
    ]
   },
   {
-   "full_name": "qbittorrent/qBittorrent",
-   "description": "qBittorrent BitTorrent client",
-   "language": "C++",
-   "stars": 42463,
-   "forks": 5078,
+   "full_name": "oraios/serena",
+   "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent",
+   "language": "Python",
+   "stars": 32266,
+   "forks": 2233,
    "gained": 40,
    "appearances": [
     {
      "period": "daily",
-     "language": "any",
-     "rank": 11,
+     "language": "python",
+     "rank": 14,
      "gained": 40
     }
    ]
   },
   {
-   "full_name": "ANDRETRIPOL/OpenGhost",
-   "description": "Open desktop AI agent for Windows, macOS and Linux, written from scratch: its own agent engine, its own browser tooling and its own drawing engine that shows what it explains.",
+   "full_name": "amElnagdy/delegate-skills",
+   "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
    "language": "JavaScript",
-   "stars": 483,
-   "forks": 34,
-   "gained": 33,
+   "stars": 2804,
+   "forks": 273,
+   "gained": 37,
    "appearances": [
     {
      "period": "daily",
      "language": "javascript",
-     "rank": 6,
+     "rank": 9,
+     "gained": 37
+    }
+   ]
+  },
+  {
+   "full_name": "JiaFeiMiao-K-Cat/DiscImageStudio",
+   "description": "",
+   "language": "C#",
+   "stars": 12023,
+   "forks": 485,
+   "gained": 37,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "c#",
+     "rank": 15,
+     "gained": 37
+    }
+   ]
+  },
+  {
+   "full_name": "agent-substrate/substrate",
+   "description": "Agent Substrate: the core system",
+   "language": "Go",
+   "stars": 9064,
+   "forks": 1035,
+   "gained": 33,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "go",
+     "rank": 18,
      "gained": 33
     }
    ]
@@ -2495,31 +2685,31 @@
    "full_name": "restic/restic",
    "description": "Fast, secure, efficient backup program",
    "language": "Go",
-   "stars": 37930,
-   "forks": 2046,
-   "gained": 33,
+   "stars": 37880,
+   "forks": 2050,
+   "gained": 31,
    "appearances": [
     {
      "period": "daily",
      "language": "go",
-     "rank": 11,
-     "gained": 33
+     "rank": 16,
+     "gained": 31
     }
    ]
   },
   {
-   "full_name": "HeyOkay/HaloBattery",
-   "description": "Battery levels for wireless devices in the Windows tray. C#/.NET NativeAOT with on-demand WinUI Settings.",
+   "full_name": "babalae/better-genshin-impact",
+   "description": "📦BetterGI · 更好的原神 - 自动拾取 | 自动剧情 | 全自动钓鱼(AI) | 全自动七圣召唤 | 自动伐木 | 自动刷本 | 自动采集/挖矿/锄地 | 一条龙 | 全连音游 | 自动烹饪 | 桌面分身 - UI Automation Testing Tools For Genshin Impact",
    "language": "C#",
-   "stars": 1011,
-   "forks": 130,
-   "gained": 33,
+   "stars": 18793,
+   "forks": 1418,
+   "gained": 31,
    "appearances": [
     {
      "period": "daily",
      "language": "c#",
-     "rank": 3,
-     "gained": 33
+     "rank": 13,
+     "gained": 31
     }
    ]
   },
@@ -2527,46 +2717,46 @@
    "full_name": "selvoxel/corestrap",
    "description": "An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap)",
    "language": "C#",
-   "stars": 3294,
-   "forks": 1145,
+   "stars": 3299,
+   "forks": 1147,
    "gained": 29,
    "appearances": [
     {
      "period": "weekly",
      "language": "c#",
-     "rank": 13,
+     "rank": 8,
      "gained": 29
     }
    ]
   },
   {
-   "full_name": "nexmoe/VidBee",
-   "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-   "language": "TypeScript",
-   "stars": 11326,
-   "forks": 881,
+   "full_name": "gofiber/fiber",
+   "description": "⚡️ Express inspired web framework written in Go",
+   "language": "Go",
+   "stars": 40438,
+   "forks": 2282,
    "gained": 28,
    "appearances": [
     {
      "period": "daily",
-     "language": "typescript",
-     "rank": 9,
+     "language": "go",
+     "rank": 2,
      "gained": 28
     }
    ]
   },
   {
-   "full_name": "dotnet/aspnetcore",
-   "description": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.",
-   "language": "C#",
-   "stars": 38566,
-   "forks": 11300,
+   "full_name": "jesseduffield/lazygit",
+   "description": "simple terminal UI for git commands",
+   "language": "Go",
+   "stars": 84447,
+   "forks": 3264,
    "gained": 28,
    "appearances": [
     {
-     "period": "weekly",
-     "language": "c#",
-     "rank": 5,
+     "period": "daily",
+     "language": "go",
+     "rank": 21,
      "gained": 28
     }
    ]
@@ -2575,8 +2765,8 @@
    "full_name": "umbraco/Umbraco-CMS",
    "description": "Umbraco is a free and open source .NET content management system helping you deliver delightful digital experiences.",
    "language": "C#",
-   "stars": 5313,
-   "forks": 2965,
+   "stars": 5314,
+   "forks": 2963,
    "gained": 28,
    "appearances": [
     {
@@ -2588,11 +2778,33 @@
    ]
   },
   {
-   "full_name": "go-gitea/gitea",
-   "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
+   "full_name": "dotnet/aspnetcore",
+   "description": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.",
+   "language": "C#",
+   "stars": 38578,
+   "forks": 11286,
+   "gained": 9,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "c#",
+     "rank": 11,
+     "gained": 9
+    },
+    {
+     "period": "weekly",
+     "language": "c#",
+     "rank": 14,
+     "gained": 27
+    }
+   ]
+  },
+  {
+   "full_name": "Autumn-27/ScopeSentry",
+   "description": "ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes",
    "language": "Go",
-   "stars": 59624,
-   "forks": 7510,
+   "stars": 2961,
+   "forks": 834,
    "gained": 26,
    "appearances": [
     {
@@ -2604,17 +2816,17 @@
    ]
   },
   {
-   "full_name": "OpenListTeam/OpenList",
-   "description": "A new AList Fork to Anti Trust Crisis",
-   "language": "Go",
-   "stars": 26199,
-   "forks": 2553,
+   "full_name": "lostindark/DriverStoreExplorer",
+   "description": "Driver Store Explorer",
+   "language": "C#",
+   "stars": 12377,
+   "forks": 574,
    "gained": 26,
    "appearances": [
     {
      "period": "daily",
-     "language": "go",
-     "rank": 18,
+     "language": "c#",
+     "rank": 5,
      "gained": 26
     }
    ]
@@ -2623,163 +2835,131 @@
    "full_name": "dotnet/runtime",
    "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
    "language": "C#",
-   "stars": 18502,
-   "forks": 5824,
-   "gained": 5,
+   "stars": 18498,
+   "forks": 5831,
+   "gained": 26,
    "appearances": [
-    {
-     "period": "daily",
-     "language": "c#",
-     "rank": 12,
-     "gained": 5
-    },
     {
      "period": "weekly",
      "language": "c#",
-     "rank": 2,
+     "rank": 7,
      "gained": 26
     }
    ]
   },
   {
-   "full_name": "mudler/LocalAI",
-   "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+   "full_name": "google/ax",
+   "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
    "language": "Go",
-   "stars": 50868,
-   "forks": 4696,
-   "gained": 24,
+   "stars": 15341,
+   "forks": 862,
+   "gained": 25,
    "appearances": [
     {
      "period": "daily",
      "language": "go",
-     "rank": 6,
+     "rank": 12,
+     "gained": 25
+    }
+   ]
+  },
+  {
+   "full_name": "NextAgentX/qoder-trae-workbuddy-switch",
+   "description": "WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitoring / check-in / transfer to API.",
+   "language": "Rust",
+   "stars": 623,
+   "forks": 128,
+   "gained": 25,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "rust",
+     "rank": 9,
+     "gained": 25
+    }
+   ]
+  },
+  {
+   "full_name": "clockworklabs/BitCraftPublic",
+   "description": "The open source server code for the BitCraft MMORPG",
+   "language": "C#",
+   "stars": 683,
+   "forks": 120,
+   "gained": 24,
+   "appearances": [
+    {
+     "period": "weekly",
+     "language": "c#",
+     "rank": 11,
      "gained": 24
     }
    ]
   },
   {
-   "full_name": "vshulcz/deja-vu",
-   "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.",
+   "full_name": "keploy/keploy",
+   "description": "Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing.",
    "language": "Go",
-   "stars": 1855,
-   "forks": 248,
-   "gained": 23,
+   "stars": 20238,
+   "forks": 2512,
+   "gained": 22,
    "appearances": [
     {
      "period": "daily",
      "language": "go",
-     "rank": 3,
-     "gained": 23
-    }
-   ]
-  },
-  {
-   "full_name": "builtbybel/FluentCleaner",
-   "description": "A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone.",
-   "language": "C#",
-   "stars": 8259,
-   "forks": 277,
-   "gained": 23,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "c#",
-     "rank": 14,
-     "gained": 23
-    }
-   ]
-  },
-  {
-   "full_name": "maillab/cloud-mail",
-   "description": "An all-in-one email service platform powered by Cloudflare | 基于 Cloudflare 的一站式邮箱服务平台 | Cloudflare Email 邮箱 Mail",
-   "language": "JavaScript",
-   "stars": 16941,
-   "forks": 24753,
-   "gained": 22,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "javascript",
-     "rank": 10,
+     "rank": 19,
      "gained": 22
     }
    ]
   },
   {
-   "full_name": "openwrt/luci",
-   "description": "LuCI - OpenWrt Configuration Interface",
-   "language": "JavaScript",
-   "stars": 8069,
-   "forks": 3091,
-   "gained": 22,
+   "full_name": "microsoft/mcp",
+   "description": "Catalog of official Microsoft MCP (Model Context Protocol) server implementations for AI-powered data access and tool integration",
+   "language": "C#",
+   "stars": 3942,
+   "forks": 709,
+   "gained": 21,
    "appearances": [
     {
-     "period": "daily",
-     "language": "javascript",
-     "rank": 11,
-     "gained": 22
+     "period": "weekly",
+     "language": "c#",
+     "rank": 12,
+     "gained": 21
     }
    ]
   },
   {
-   "full_name": "seerge/g-helper",
-   "description": "Lightweight Armoury Crate alternative for Asus laptops with nearly the same functionality. Works with ROG Zephyrus, Flow, TUF, Strix, Scar, ProArt, Vivobook, Zenbook, Expertbook, ROG Ally, and more.",
+   "full_name": "btcpayserver/btcpayserver",
+   "description": "Accept Bitcoin payments. Free, open-source & self-hosted, Bitcoin payment processor.",
    "language": "C#",
-   "stars": 16454,
-   "forks": 728,
-   "gained": 22,
+   "stars": 7977,
+   "forks": 2085,
+   "gained": 5,
    "appearances": [
     {
      "period": "daily",
      "language": "c#",
-     "rank": 9,
-     "gained": 22
-    }
-   ]
-  },
-  {
-   "full_name": "QuantConnect/Lean",
-   "description": "Lean Algorithmic Trading Engine by QuantConnect (Python, C#)",
-   "language": "C#",
-   "stars": 23019,
-   "forks": 5524,
-   "gained": 19,
-   "appearances": [
+     "rank": 6,
+     "gained": 5
+    },
     {
-     "period": "daily",
+     "period": "weekly",
      "language": "c#",
-     "rank": 7,
-     "gained": 19
+     "rank": 13,
+     "gained": 20
     }
    ]
   },
   {
-   "full_name": "HuskerMinion/techo5",
-   "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+   "full_name": "rasonyang/ai-native-callcenter",
+   "description": "Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without dropping it. Runs on FreeSWITCH with your SIP trunk and realtime model (OpenAI, Gemini Live, Grok, Qwen, Doubao, or any compatible gateway).",
    "language": "Go",
-   "stars": 1113,
-   "forks": 197,
-   "gained": 18,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "go",
-     "rank": 8,
-     "gained": 18
-    }
-   ]
-  },
-  {
-   "full_name": "millida/launcher",
-   "description": "Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic Java, skins, friends. Open source, Tauri 2 + React.",
-   "language": "TypeScript",
-   "stars": 1150,
-   "forks": 38,
+   "stars": 977,
+   "forks": 213,
    "gained": 16,
    "appearances": [
     {
      "period": "daily",
-     "language": "typescript",
+     "language": "go",
      "rank": 17,
      "gained": 16
     }
@@ -2789,63 +2969,47 @@
    "full_name": "mikefarah/yq",
    "description": "yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor",
    "language": "Go",
-   "stars": 16516,
-   "forks": 1877,
-   "gained": 14,
+   "stars": 16466,
+   "forks": 1839,
+   "gained": 15,
    "appearances": [
     {
      "period": "daily",
      "language": "go",
-     "rank": 2,
-     "gained": 14
+     "rank": 9,
+     "gained": 15
     }
    ]
   },
   {
-   "full_name": "k1tbyte/Wand-Enhancer",
-   "description": "Advanced UX and interoperability extension for Wand (WeMod) app",
+   "full_name": "madoiscool/LuaTools",
+   "description": "AppID Manager for ST",
    "language": "C#",
-   "stars": 33723,
-   "forks": 2605,
+   "stars": 1127,
+   "forks": 131,
    "gained": 14,
    "appearances": [
     {
      "period": "daily",
      "language": "c#",
-     "rank": 13,
+     "rank": 14,
      "gained": 14
     }
    ]
   },
   {
-   "full_name": "callstack/agent-device",
-   "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
-   "language": "TypeScript",
-   "stars": 5722,
-   "forks": 458,
-   "gained": 13,
+   "full_name": "milvus-io/milvus",
+   "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+   "language": "Go",
+   "stars": 46879,
+   "forks": 4375,
+   "gained": 12,
    "appearances": [
     {
      "period": "daily",
-     "language": "typescript",
-     "rank": 12,
-     "gained": 13
-    }
-   ]
-  },
-  {
-   "full_name": "cube-js/cube",
-   "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
-   "language": "Rust",
-   "stars": 21393,
-   "forks": 2222,
-   "gained": 13,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "rust",
-     "rank": 6,
-     "gained": 13
+     "language": "go",
+     "rank": 20,
+     "gained": 12
     }
    ]
   },
@@ -2854,68 +3018,62 @@
    "description": "The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs.",
    "language": "C#",
    "stars": 20808,
-   "forks": 4411,
-   "gained": 3,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "c#",
-     "rank": 4,
-     "gained": 3
-    },
-    {
-     "period": "weekly",
-     "language": "c#",
-     "rank": 9,
-     "gained": 13
-    }
-   ]
-  },
-  {
-   "full_name": "File-New-Project/EarTrumpet",
-   "description": "EarTrumpet - Volume Control for Windows",
-   "language": "C#",
-   "stars": 11681,
-   "forks": 627,
-   "gained": 13,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "c#",
-     "rank": 6,
-     "gained": 13
-    }
-   ]
-  },
-  {
-   "full_name": "sqlc-dev/sqlc",
-   "description": "Generate type-safe code from SQL",
-   "language": "Go",
-   "stars": 18675,
-   "forks": 1228,
+   "forks": 4412,
    "gained": 12,
    "appearances": [
     {
-     "period": "daily",
-     "language": "go",
-     "rank": 5,
+     "period": "weekly",
+     "language": "c#",
+     "rank": 4,
      "gained": 12
     }
    ]
   },
   {
-   "full_name": "pacocartones/free-llm-api-hub",
-   "description": "A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own docs, and machine-readable. No hype, no dead links.",
-   "language": "JavaScript",
-   "stars": 184,
-   "forks": 302,
-   "gained": 10,
+   "full_name": "google/brotli",
+   "description": "Brotli compression format",
+   "language": "TypeScript",
+   "stars": 15239,
+   "forks": 1434,
+   "gained": 11,
    "appearances": [
     {
      "period": "daily",
-     "language": "javascript",
-     "rank": 7,
-     "gained": 10
+     "language": "typescript",
+     "rank": 11,
+     "gained": 11
+    }
+   ]
+  },
+  {
+   "full_name": "duplicati/duplicati",
+   "description": "Store securely encrypted backups in the cloud!",
+   "language": "C#",
+   "stars": 15348,
+   "forks": 1108,
+   "gained": 11,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "c#",
+     "rank": 4,
+     "gained": 11
+    }
+   ]
+  },
+  {
+   "full_name": "VlcekM/MeitouClient",
+   "description": "Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.",
+   "language": "C#",
+   "stars": 234,
+   "forks": 58,
+   "gained": 9,
+   "appearances": [
+    {
+     "period": "daily",
+     "language": "c#",
+     "rank": 2,
+     "gained": 9
     }
    ]
   },
@@ -2923,56 +3081,24 @@
    "full_name": "Radarr/Radarr",
    "description": "Movie organizer/manager for usenet and torrent users.",
    "language": "C#",
-   "stars": 14998,
-   "forks": 1290,
-   "gained": 9,
+   "stars": 15005,
+   "forks": 1289,
+   "gained": 8,
    "appearances": [
     {
      "period": "daily",
      "language": "c#",
-     "rank": 5,
-     "gained": 9
+     "rank": 16,
+     "gained": 8
     }
    ]
   },
   {
-   "full_name": "BepInEx/BepInEx",
-   "description": "Unity / XNA game patcher and plugin framework",
+   "full_name": "dotnet/skills",
+   "description": "Repository for skills to assist AI coding agents with .NET and C#",
    "language": "C#",
-   "stars": 9218,
-   "forks": 949,
-   "gained": 9,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "c#",
-     "rank": 15,
-     "gained": 9
-    }
-   ]
-  },
-  {
-   "full_name": "franciscoBSalgueiro/en-croissant",
-   "description": "The Ultimate Chess Toolkit",
-   "language": "TypeScript",
-   "stars": 2127,
-   "forks": 401,
-   "gained": 7,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "typescript",
-     "rank": 19,
-     "gained": 7
-    }
-   ]
-  },
-  {
-   "full_name": "TelegramMessenger/Unigram",
-   "description": "Telegram for Windows",
-   "language": "C#",
-   "stars": 5619,
-   "forks": 740,
+   "stars": 6567,
+   "forks": 534,
    "gained": 7,
    "appearances": [
     {
@@ -2984,81 +3110,33 @@
    ]
   },
   {
-   "full_name": "Jackett/Jackett",
-   "description": "API Support for your favorite torrent trackers",
+   "full_name": "1Remote/1Remote",
+   "description": "One Remote Access Manager to Rule Them All",
    "language": "C#",
-   "stars": 16508,
-   "forks": 1627,
-   "gained": 6,
+   "stars": 6206,
+   "forks": 513,
+   "gained": 3,
    "appearances": [
     {
      "period": "daily",
      "language": "c#",
-     "rank": 11,
-     "gained": 6
-    }
-   ]
-  },
-  {
-   "full_name": "aldinokemal/go-whatsapp-web-multidevice",
-   "description": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
-   "language": "Go",
-   "stars": 5199,
-   "forks": 1277,
-   "gained": 5,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "go",
-     "rank": 17,
-     "gained": 5
-    }
-   ]
-  },
-  {
-   "full_name": "simulot/immich-go",
-   "description": "An alternative to the immich-CLI command that doesn't depend on nodejs installation. It tries its best for importing google photos takeout archives.",
-   "language": "Go",
-   "stars": 7313,
-   "forks": 295,
-   "gained": 4,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "go",
      "rank": 12,
-     "gained": 4
+     "gained": 3
     }
    ]
   },
   {
-   "full_name": "prometheus/alertmanager",
-   "description": "Prometheus Alertmanager",
-   "language": "Go",
-   "stars": 8743,
-   "forks": 2539,
-   "gained": 4,
-   "appearances": [
-    {
-     "period": "daily",
-     "language": "go",
-     "rank": 13,
-     "gained": 4
-    }
-   ]
-  },
-  {
-   "full_name": "kubeflow/pipelines",
-   "description": "Machine Learning Pipelines for Kubeflow",
-   "language": "Go",
-   "stars": 4286,
-   "forks": 2241,
+   "full_name": "openwrt/luci",
+   "description": "LuCI - OpenWrt Configuration Interface",
+   "language": "JavaScript",
+   "stars": 8069,
+   "forks": 3092,
    "gained": 2,
    "appearances": [
     {
      "period": "daily",
-     "language": "go",
-     "rank": 16,
+     "language": "javascript",
+     "rank": 10,
      "gained": 2
     }
    ]
@@ -3067,14 +3145,14 @@
    "full_name": "Azure/azure-sdk-for-net",
    "description": "This repository is for active development of the Azure SDK for .NET. For consumers of the SDK we recommend visiting our public developer docs at https://learn.microsoft.com/dotnet/azure/ or our versioned developer docs at https://azure.github.io/azure-sdk-for-net .",
    "language": "C#",
-   "stars": 6074,
-   "forks": 5238,
+   "stars": 6075,
+   "forks": 5239,
    "gained": 1,
    "appearances": [
     {
      "period": "weekly",
      "language": "c#",
-     "rank": 14,
+     "rank": 15,
      "gained": 1
     }
    ]
